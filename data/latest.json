@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:19:41+00:00Z",
+  "updated_at": "2026-11-29T15:22:41+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -1915,39 +1915,6 @@
           "icon": "⚔️",
           "items": [
             {
-              "id": "gdelt_1330568482",
-              "title": "ORGANIZED CRIME → nan : Use unconventional violence, not specified below (Gaza, Israel (general), Israel)",
-              "title_en": "ORGANIZED CRIME → nan : Use unconventional violence, not specified below (Gaza, Israel (general), Israel)",
-              "summary": "GDELT Event: Use unconventional violence, not specified below. Actors: ORGANIZED CRIME / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -9.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Use unconventional violence, not specified below. Actors: ORGANIZED CRIME / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -9.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "jpost.com",
-              "date": "2026-10-29",
-              "url": "http://www.jpost.com/opinion/article-913305",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -9.0
-              },
-              "gdelt_meta": {
-                "event_id": "1330568482",
-                "event_code": "180",
-                "cameo_desc": "Use unconventional violence, not specified below",
-                "actor1": "ORGANIZED CRIME",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 31.4167,
-                "geo_lon": 34.3333,
-                "geo_name": "Gaza, Israel (general), Israel"
-              },
-              "admiralty_source": "B",
-              "admiralty_info": 3,
-              "admiralty_code": "B3"
-            },
-            {
               "id": "gdelt_1330748739",
               "title": "nan → NEIGHBORHOOD : Engage in ethnic cleansing (Hebron, Israel (general), Israel)",
               "title_en": "nan → NEIGHBORHOOD : Engage in ethnic cleansing (Hebron, Israel (general), Israel)",
@@ -3658,6 +3625,39 @@
                 "geo_lat": 38.8951,
                 "geo_lon": -77.0364,
                 "geo_name": "Washington, District of Columbia, United States"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1335500863",
+              "title": "TERRORIST → nan : Fight with small arms and light weapons (Jerusalem, Israel (general), Israel)",
+              "title_en": "TERRORIST → nan : Fight with small arms and light weapons (Jerusalem, Israel (general), Israel)",
+              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: TERRORIST / nan. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: TERRORIST / nan. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "theyeshivaworld.com",
+              "date": "2026-11-28",
+              "url": "https://www.theyeshivaworld.com/news/israel-news/2629478/idf-officer-wounded-terrorist-attempts-to-seize-officers-weapon-during-operation-in-shomron.html",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1335500863",
+                "event_code": "193",
+                "cameo_desc": "Fight with small arms and light weapons",
+                "actor1": "TERRORIST",
+                "actor2": "nan",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 31.7667,
+                "geo_lon": 35.2333,
+                "geo_name": "Jerusalem, Israel (general), Israel"
               },
               "admiralty_source": "C",
               "admiralty_info": 3,
@@ -5729,6 +5729,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1335500821",
+              "title": "ISLAM → JUDAISM : Impose administrative sanctions, not specified below (Iran)",
+              "title_en": "ISLAM → JUDAISM : Impose administrative sanctions, not specified below (Iran)",
+              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISLAM / JUDAISM. Location: Iran. Goldstein Scale: -5.0. Mentioned in 5 sources.",
+              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISLAM / JUDAISM. Location: Iran. Goldstein Scale: -5.0. Mentioned in 5 sources.",
+              "source": "gdelt",
+              "source_label": "collider.com",
+              "date": "2026-11-28",
+              "url": "https://collider.com/movies-you-cannot-watch/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 5,
+                "sources": 1,
+                "articles": 5,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1335500821",
+                "event_code": "172",
+                "cameo_desc": "Impose administrative sanctions, not specified below",
+                "actor1": "ISLAM",
+                "actor2": "JUDAISM",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 32.0,
+                "geo_lon": 53.0,
+                "geo_name": "Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -6660,13 +6693,13 @@
     }
   },
   "stats": {
-    "total_items": 189,
+    "total_items": 190,
     "sources": {
-      "gdelt": 189
+      "gdelt": 190
     },
     "date_range": {
-      "from": "2026-10-29",
-      "to": "2026-11-27"
+      "from": "2026-10-30",
+      "to": "2026-11-28"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
