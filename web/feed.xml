@@ -5,8 +5,28 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:22:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:05 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[巴以冲突] TERRORIST → nan : Fight with small arms and light weapons (Jerusalem, Israel (general), Israel)</title>
+      <link>https://www.theyeshivaworld.com/news/israel-news/2629478/idf-officer-wounded-terrorist-attempts-to-seize-officers-weapon-during-operation-in-shomron.html</link>
+      <description>GDELT Event: Fight with small arms and light weapons. Actors: TERRORIST / nan. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 10 sources.</description>
+      <guid isPermaLink="true">https://www.theyeshivaworld.com/news/israel-news/2629478/idf-officer-wounded-terrorist-attempts-to-seize-officers-weapon-during-operation-in-shomron.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>巴以冲突</category>
+      <category>军事动态</category>
+      <source url="https://www.theyeshivaworld.com/news/israel-news/2629478/idf-officer-wounded-terrorist-attempts-to-seize-officers-weapon-during-operation-in-shomron.html">theyeshivaworld.com</source>
+    </item>
+    <item>
+      <title>[美伊对峙] ISLAM → JUDAISM : Impose administrative sanctions, not specified below (Iran)</title>
+      <link>https://collider.com/movies-you-cannot-watch/</link>
+      <description>GDELT Event: Impose administrative sanctions, not specified below. Actors: ISLAM / JUDAISM. Location: Iran. Goldstein Scale: -5.0. Mentioned in 5 sources.</description>
+      <guid isPermaLink="true">https://collider.com/movies-you-cannot-watch/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>美伊对峙</category>
+      <category>外交谈判</category>
+      <source url="https://collider.com/movies-you-cannot-watch/">collider.com</source>
+    </item>
     <item>
       <title>[俄乌战争] FRENCH → nan : Use conventional military force, not specified below (Ukraine)</title>
       <link>https://www.arabnews.com/world/french-far-right-leader-le-pen-clashes-with-macron-over-eu-budget-3014325</link>
@@ -486,26 +506,6 @@
       <category>巴以冲突</category>
       <category>军事动态</category>
       <source url="https://www.algemeiner.com/2026/11/20/iraqi-security-forces-deploy-iran-backed-militia-stronghold/">algemeiner.com</source>
-    </item>
-    <item>
-      <title>[巴以冲突] nan → GAZA : Use conventional military force, not specified below (Rafah, Gaza Strip (general), Gaza Strip)</title>
-      <link>https://www.aljazeera.com/news/2026/11/20/palestinian-anti-hamas-groups-accused-of-role-in-israel-gaza-operation</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: nan / GAZA. Location: Rafah, Gaza Strip (general), Gaza Strip. Goldstein Scale: -10.0. Mentioned in 4 sources.</description>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/11/20/palestinian-anti-hamas-groups-accused-of-role-in-israel-gaza-operation</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.aljazeera.com/news/2026/11/20/palestinian-anti-hamas-groups-accused-of-role-in-israel-gaza-operation">aljazeera.com</source>
-    </item>
-    <item>
-      <title>[巴以冲突] CIVILIAN → nan : Engage in mass killings (Gaza, Israel (general), Israel)</title>
-      <link>https://www.algemeiner.com/2026/11/20/hamas-curriculum-behind-oct-7/</link>
-      <description>GDELT Event: Engage in mass killings. Actors: CIVILIAN / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.</description>
-      <guid isPermaLink="true">https://www.algemeiner.com/2026/11/20/hamas-curriculum-behind-oct-7/</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.algemeiner.com/2026/11/20/hamas-curriculum-behind-oct-7/">algemeiner.com</source>
     </item>
   </channel>
 </rss>
