@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-11-30T18:45:21+00:00",
-  "latest_updated_at": "2026-11-30T18:45:21.073470+00:00",
-  "total_unique_items": 193,
+  "generated_at": "2026-12-02T01:38:06+00:00",
+  "latest_updated_at": "2026-12-02T01:38:05.921927+00:00",
+  "total_unique_items": 200,
   "by_source": {
-    "gdelt": 193
+    "gdelt": 200
   },
   "top_domains": {
+    "theyeshivaworld.com": {
+      "count": 8,
+      "last_date": "2026-12-01",
+      "orphans": 0
+    },
     "middleeasteye.net": {
       "count": 8,
       "last_date": "2026-11-22",
@@ -14,11 +19,6 @@
     "jpost.com": {
       "count": 8,
       "last_date": "2026-11-29",
-      "orphans": 0
-    },
-    "theyeshivaworld.com": {
-      "count": 6,
-      "last_date": "2026-11-28",
       "orphans": 0
     },
     "arabnews.com": {
@@ -44,6 +44,11 @@
     "english.news.cn": {
       "count": 4,
       "last_date": "2026-11-22",
+      "orphans": 0
+    },
+    "nypost.com": {
+      "count": 4,
+      "last_date": "2026-11-30",
       "orphans": 0
     },
     "news.antiwar.com": {
@@ -76,11 +81,6 @@
       "last_date": "2026-11-29",
       "orphans": 0
     },
-    "nypost.com": {
-      "count": 3,
-      "last_date": "2026-11-17",
-      "orphans": 0
-    },
     "news.crossmap.com": {
       "count": 3,
       "last_date": "2026-11-09",
@@ -108,14 +108,6 @@
     }
   },
   "date_histogram": [
-    {
-      "date": "2026-11-17",
-      "count": 3
-    },
-    {
-      "date": "2026-11-18",
-      "count": 1
-    },
     {
       "date": "2026-11-19",
       "count": 12
@@ -162,17 +154,25 @@
     },
     {
       "date": "2026-11-30",
+      "count": 5
+    },
+    {
+      "date": "2026-12-01",
+      "count": 5
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ],
   "llm_coverage": {
-    "total": 193,
-    "criticality_coverage": 0.0933,
+    "total": 200,
+    "criticality_coverage": 0.105,
     "title_en_coverage": 1.0,
     "summary_en_coverage": 1.0,
     "clustered": 0,
     "cross_bias_items": 0,
-    "missing_criticality": 175,
+    "missing_criticality": 179,
     "missing_title_en": 0,
     "missing_summary_en": 0
   },
@@ -186,8 +186,8 @@
     {
       "code": "high_missing_criticality",
       "severity": "warn",
-      "message": "BLUF 缺失率 90.7% (>5%)",
-      "missing": 175
+      "message": "BLUF 缺失率 89.5% (>5%)",
+      "missing": 179
     }
   ],
   "status": "degraded"
