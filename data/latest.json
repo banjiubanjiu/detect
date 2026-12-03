@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:38:06+00:00Z",
+  "updated_at": "2026-12-03T06:38:14+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,105 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331146525",
-              "title": "RUSSIAN → UKRAINE : Use conventional military force, not specified below (Kherson, Khersons'ka Oblast', Ukraine)",
-              "title_en": "RUSSIAN → UKRAINE : Use conventional military force, not specified below (Kherson, Khersons'ka Oblast', Ukraine)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / UKRAINE. Location: Kherson, Khersons'ka Oblast', Ukraine. Goldstein Scale: -10.0. Mentioned in 24 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / UKRAINE. Location: Kherson, Khersons'ka Oblast', Ukraine. Goldstein Scale: -10.0. Mentioned in 24 sources.",
-              "source": "gdelt",
-              "source_label": "canberratimes.com.au",
-              "date": "2026-11-02",
-              "url": "https://www.canberratimes.com.au/story/9384723/russian-bombing-kills-26-in-ukraine-village-school/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 24,
-                "sources": 4,
-                "articles": 24,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146525",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "RUSSIAN",
-                "actor2": "UKRAINE",
-                "actor1_country": "RUS",
-                "actor2_country": "UKR",
-                "geo_lat": 46.6558,
-                "geo_lon": 32.6178,
-                "geo_name": "Kherson, Khersons'ka Oblast', Ukraine"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331145866",
-              "title": "nan → RUSSIA : Employ aerial weapons (Kyiv, Kyyiv, Misto, Ukraine)",
-              "title_en": "nan → RUSSIA : Employ aerial weapons (Kyiv, Kyyiv, Misto, Ukraine)",
-              "summary": "GDELT Event: Employ aerial weapons. Actors: nan / RUSSIA. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 7 sources.",
-              "summary_en": "GDELT Event: Employ aerial weapons. Actors: nan / RUSSIA. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 7 sources.",
-              "source": "gdelt",
-              "source_label": "hotair.com",
-              "date": "2026-11-02",
-              "url": "https://hotair.com/john-s-2/2026/11/02/ukraine-struck-three-refineries-in-three-days-n3820588",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 7,
-                "sources": 1,
-                "articles": 7,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331145866",
-                "event_code": "195",
-                "cameo_desc": "Employ aerial weapons",
-                "actor1": "nan",
-                "actor2": "RUSSIA",
-                "actor1_country": "nan",
-                "actor2_country": "RUS",
-                "geo_lat": 50.4333,
-                "geo_lon": 30.5167,
-                "geo_name": "Kyiv, Kyyiv, Misto, Ukraine"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331146605",
-              "title": "UKRAINE → VILLAGE : Conduct suicide, car, or other non-military bombing, not spec below (Moscow, Moskva, Russia)",
-              "title_en": "UKRAINE → VILLAGE : Conduct suicide, car, or other non-military bombing, not spec below (Moscow, Moskva, Russia)",
-              "summary": "GDELT Event: Conduct suicide, car, or other non-military bombing, not spec below. Actors: UKRAINE / VILLAGE. Location: Moscow, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "summary_en": "GDELT Event: Conduct suicide, car, or other non-military bombing, not spec below. Actors: UKRAINE / VILLAGE. Location: Moscow, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "source": "gdelt",
-              "source_label": "staradvertiser.com",
-              "date": "2026-11-02",
-              "url": "https://www.staradvertiser.com/2026/11/02/breaking-news/russian-bombing-kills-26-in-village-in-southeastern-ukraine/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 6,
-                "sources": 1,
-                "articles": 6,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146605",
-                "event_code": "183",
-                "cameo_desc": "Conduct suicide, car, or other non-military bombing, not spec below",
-                "actor1": "UKRAINE",
-                "actor2": "VILLAGE",
-                "actor1_country": "UKR",
-                "actor2_country": "nan",
-                "geo_lat": 55.7522,
-                "geo_lon": 37.6156,
-                "geo_name": "Moscow, Moskva, Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331334508",
               "title": "UKRAINIAN → RUSSIAN : Employ aerial weapons (Dnipro, Ukraine (general), Ukraine)",
@@ -1074,38 +975,32 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
-            }
-          ]
-        },
-        "diplomacy": {
-          "label": "外交谈判",
-          "icon": "🕊️",
-          "items": [
+            },
             {
-              "id": "gdelt_1331146370",
-              "title": "PARLIAMENT → RUSSIA : Impose administrative sanctions, not specified below (Russia)",
-              "title_en": "PARLIAMENT → RUSSIA : Impose administrative sanctions, not specified below (Russia)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: PARLIAMENT / RUSSIA. Location: Russia. Goldstein Scale: -5.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: PARLIAMENT / RUSSIA. Location: Russia. Goldstein Scale: -5.0. Mentioned in 10 sources.",
+              "id": "gdelt_1336145294",
+              "title": "RUSSIA → nan : Use conventional military force, not specified below (Russia)",
+              "title_en": "RUSSIA → nan : Use conventional military force, not specified below (Russia)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / nan. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / nan. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
               "source": "gdelt",
-              "source_label": "nzherald.co.nz",
-              "date": "2026-11-02",
-              "url": "https://www.nzherald.co.nz/nz/politics/russian-ambassador-calls-on-parliament-to-lift-sanctions-on-russia/TPCD2DSR6FD27F5OT26N6P745Q/",
+              "source_label": "article.wn.com",
+              "date": "2026-12-02",
+              "url": "https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/",
               "primary_conflict": "russia-ukraine",
               "metrics": {
-                "mentions": 10,
+                "mentions": 2,
                 "sources": 1,
-                "articles": 10,
-                "goldstein": -5.0
+                "articles": 2,
+                "goldstein": -10.0
               },
               "gdelt_meta": {
-                "event_id": "1331146370",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "PARLIAMENT",
-                "actor2": "RUSSIA",
-                "actor1_country": "nan",
-                "actor2_country": "RUS",
+                "event_id": "1336145294",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIA",
+                "actor2": "nan",
+                "actor1_country": "RUS",
+                "actor2_country": "nan",
                 "geo_lat": 60.0,
                 "geo_lon": 100.0,
                 "geo_name": "Russia"
@@ -1113,40 +1008,13 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331146220",
-              "title": "THE EU → RUSSIAN : Impose administrative sanctions, not specified below (Kremlin, Moskva, Russia)",
-              "title_en": "THE EU → RUSSIAN : Impose administrative sanctions, not specified below (Kremlin, Moskva, Russia)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: THE EU / RUSSIAN. Location: Kremlin, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 8 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: THE EU / RUSSIAN. Location: Kremlin, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 8 sources.",
-              "source": "gdelt",
-              "source_label": "dailycaller.com",
-              "date": "2026-11-02",
-              "url": "https://dailycaller.com/2026/11/02/russian-gas-europe-ukraine-pipelines-steve-witkoff-jared-kushner-richard-goldberg/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 8,
-                "sources": 1,
-                "articles": 8,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146220",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "THE EU",
-                "actor2": "RUSSIAN",
-                "actor1_country": "EUR",
-                "actor2_country": "RUS",
-                "geo_lat": 55.7522,
-                "geo_lon": 37.6156,
-                "geo_name": "Kremlin, Moskva, Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
+            }
+          ]
+        },
+        "diplomacy": {
+          "label": "外交谈判",
+          "icon": "🕊️",
+          "items": [
             {
               "id": "gdelt_1331716038",
               "title": "UKRAINE → nan : Arrest, detain, or charge with legal action (Komyshuvakha, Zaporiz'ka Oblast', Ukraine)",
@@ -1748,39 +1616,6 @@
           "icon": "💬",
           "items": [
             {
-              "id": "gdelt_1331146060",
-              "title": "GERMANY → nan : Protest violently, riot (Russia)",
-              "title_en": "GERMANY → nan : Protest violently, riot (Russia)",
-              "summary": "GDELT Event: Protest violently, riot. Actors: GERMANY / nan. Location: Russia. Goldstein Scale: -7.5. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Protest violently, riot. Actors: GERMANY / nan. Location: Russia. Goldstein Scale: -7.5. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "hotair.com",
-              "date": "2026-11-02",
-              "url": "https://hotair.com/david-strom/2026/11/02/as-america-heads-to-the-polls-trying-to-decide-whether-to-be-europe-the-continent-is-falling-apart-n3820578",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -7.5
-              },
-              "gdelt_meta": {
-                "event_id": "1331146060",
-                "event_code": "145",
-                "cameo_desc": "Protest violently, riot",
-                "actor1": "GERMANY",
-                "actor2": "nan",
-                "actor1_country": "DEU",
-                "actor2_country": "nan",
-                "geo_lat": 60.0,
-                "geo_lon": 100.0,
-                "geo_name": "Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1332120935",
               "title": "RUSSIAN → RUSSIAN : Demonstrate or rally (Moscow, Moskva, Russia)",
               "title_en": "RUSSIAN → RUSSIAN : Demonstrate or rally (Moscow, Moskva, Russia)",
@@ -1947,72 +1782,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331146348",
-              "title": "LEBANESE → ISRAEL : Use conventional military force, not specified below (Gilboa, Ha?afon, Israel)",
-              "title_en": "LEBANESE → ISRAEL : Use conventional military force, not specified below (Gilboa, Ha?afon, Israel)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: LEBANESE / ISRAEL. Location: Gilboa, Ha?afon, Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: LEBANESE / ISRAEL. Location: Gilboa, Ha?afon, Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "source": "gdelt",
-              "source_label": "freebeacon.com",
-              "date": "2026-11-02",
-              "url": "https://freebeacon.com/democrats/lebanons-top-diplomat-in-detroit-attends-el-sayed-supporting-banquet-after-praising-hezbollahs-suicide-bombing-of-us-marines-as-heroic-resistance/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 6,
-                "sources": 1,
-                "articles": 6,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146348",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "LEBANESE",
-                "actor2": "ISRAEL",
-                "actor1_country": "LBN",
-                "actor2_country": "ISR",
-                "geo_lat": 32.5472,
-                "geo_lon": 35.3583,
-                "geo_name": "Gilboa, Ha?afon, Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331146395",
-              "title": "JOURNALIST → ISRAEL : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
-              "title_en": "JOURNALIST → ISRAEL : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: JOURNALIST / ISRAEL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: JOURNALIST / ISRAEL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
-              "source": "gdelt",
-              "source_label": "thenational.scot",
-              "date": "2026-11-02",
-              "url": "https://www.thenational.scot/news/26692794.protesters-target-bbc-scotland-complicity-israels-genocide/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 3,
-                "sources": 1,
-                "articles": 3,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146395",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "JOURNALIST",
-                "actor2": "ISRAEL",
-                "actor1_country": "nan",
-                "actor2_country": "ISR",
-                "geo_lat": 31.4167,
-                "geo_lon": 34.3333,
-                "geo_name": "Gaza, Israel (general), Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331333843",
               "title": "AFGHANISTAN → nan : Torture (Israel)",
@@ -3571,39 +3340,6 @@
           "icon": "🕊️",
           "items": [
             {
-              "id": "gdelt_1331146268",
-              "title": "ISRAEL → ITALIAN : Expel or deport individuals (Ashdod, HaDarom, Israel)",
-              "title_en": "ISRAEL → ITALIAN : Expel or deport individuals (Ashdod, HaDarom, Israel)",
-              "summary": "GDELT Event: Expel or deport individuals. Actors: ISRAEL / ITALIAN. Location: Ashdod, HaDarom, Israel. Goldstein Scale: -5.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Expel or deport individuals. Actors: ISRAEL / ITALIAN. Location: Ashdod, HaDarom, Israel. Goldstein Scale: -5.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "english.elpais.com",
-              "date": "2026-11-02",
-              "url": "https://english.elpais.com/international/2026-11-02/ten-european-countries-share-evidence-on-alleged-torture-of-gaza-flotilla-activists.html",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146268",
-                "event_code": "174",
-                "cameo_desc": "Expel or deport individuals",
-                "actor1": "ISRAEL",
-                "actor2": "ITALIAN",
-                "actor1_country": "ISR",
-                "actor2_country": "ITA",
-                "geo_lat": 31.7444,
-                "geo_lon": 34.6809,
-                "geo_name": "Ashdod, HaDarom, Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1331334668",
               "title": "LOUISIANA → ISRAEL : Arrest, detain, or charge with legal action (Mississippi, United States)",
               "title_en": "LOUISIANA → ISRAEL : Arrest, detain, or charge with legal action (Mississippi, United States)",
@@ -4229,6 +3965,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336145089",
+              "title": "ISRAEL → nan : Impose administrative sanctions, not specified below (Givat Haviva, H_efa, Israel)",
+              "title_en": "ISRAEL → nan : Impose administrative sanctions, not specified below (Givat Haviva, H_efa, Israel)",
+              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISRAEL / nan. Location: Givat Haviva, H_efa, Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISRAEL / nan. Location: Givat Haviva, H_efa, Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "washingtonjewishweek.com",
+              "date": "2026-12-02",
+              "url": "https://washingtonjewishweek.com/adas-israels-sami-jinich-envisions-a-peaceful-future-in-the-middle-east/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336145089",
+                "event_code": "172",
+                "cameo_desc": "Impose administrative sanctions, not specified below",
+                "actor1": "ISRAEL",
+                "actor2": "nan",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 32.4573,
+                "geo_lon": 35.0214,
+                "geo_name": "Givat Haviva, H_efa, Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4470,39 +4239,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331146256",
-              "title": "IRANIAN → CIVILIAN : Use unconventional violence, not specified below (Dallas, Texas, United States)",
-              "title_en": "IRANIAN → CIVILIAN : Use unconventional violence, not specified below (Dallas, Texas, United States)",
-              "summary": "GDELT Event: Use unconventional violence, not specified below. Actors: IRANIAN / CIVILIAN. Location: Dallas, Texas, United States. Goldstein Scale: -9.0. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Use unconventional violence, not specified below. Actors: IRANIAN / CIVILIAN. Location: Dallas, Texas, United States. Goldstein Scale: -9.0. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "klif.com",
-              "date": "2026-11-02",
-              "url": "https://www.klif.com/2026/11/02/us-warns-of-saudi-airport-attacks-as-houthi-missile-is-intercepted/",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -9.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331146256",
-                "event_code": "180",
-                "cameo_desc": "Use unconventional violence, not specified below",
-                "actor1": "IRANIAN",
-                "actor2": "CIVILIAN",
-                "actor1_country": "IRN",
-                "actor2_country": "nan",
-                "geo_lat": 32.7831,
-                "geo_lon": -96.8067,
-                "geo_name": "Dallas, Texas, United States"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331334219",
               "title": "INTERNATIONAL MARITIME ORGANIZATION → nan : Use conventional military force, not specified below (Gulf Of Oman, Iran (general), Iran)",
@@ -5737,39 +5473,6 @@
           "icon": "💬",
           "items": [
             {
-              "id": "gdelt_1331146254",
-              "title": "IRAN → nan : Demonstrate or rally (Iran)",
-              "title_en": "IRAN → nan : Demonstrate or rally (Iran)",
-              "summary": "GDELT Event: Demonstrate or rally. Actors: IRAN / nan. Location: Iran. Goldstein Scale: -6.5. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Demonstrate or rally. Actors: IRAN / nan. Location: Iran. Goldstein Scale: -6.5. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "jezebel.com",
-              "date": "2026-11-02",
-              "url": "https://www.jezebel.com/trump-too-old-president-even-more-incoherent",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -6.5
-              },
-              "gdelt_meta": {
-                "event_id": "1331146254",
-                "event_code": "141",
-                "cameo_desc": "Demonstrate or rally",
-                "actor1": "IRAN",
-                "actor2": "nan",
-                "actor1_country": "IRN",
-                "actor2_country": "nan",
-                "geo_lat": 32.0,
-                "geo_lon": 53.0,
-                "geo_name": "Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1332018885",
               "title": "IRANIAN → PRESIDENT : Demonstrate or rally (Qeshm, Kordestan, Iran)",
               "title_en": "IRANIAN → PRESIDENT : Demonstrate or rally (Qeshm, Kordestan, Iran)",
@@ -6730,13 +6433,13 @@
     }
   },
   "stats": {
-    "total_items": 191,
+    "total_items": 182,
     "sources": {
-      "gdelt": 191
+      "gdelt": 182
     },
     "date_range": {
-      "from": "2026-11-02",
-      "to": "2026-12-01"
+      "from": "2026-11-03",
+      "to": "2026-12-02"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
