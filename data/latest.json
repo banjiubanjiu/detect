@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:38:14+00:00Z",
+  "updated_at": "2026-12-04T14:35:29+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331334508",
-              "title": "UKRAINIAN → RUSSIAN : Employ aerial weapons (Dnipro, Ukraine (general), Ukraine)",
-              "title_en": "UKRAINIAN → RUSSIAN : Employ aerial weapons (Dnipro, Ukraine (general), Ukraine)",
-              "summary": "GDELT Event: Employ aerial weapons. Actors: UKRAINIAN / RUSSIAN. Location: Dnipro, Ukraine (general), Ukraine. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Employ aerial weapons. Actors: UKRAINIAN / RUSSIAN. Location: Dnipro, Ukraine (general), Ukraine. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "politico.eu",
-              "date": "2026-11-03",
-              "url": "https://www.politico.eu/article/ukraine-accession-path-eu-membership-wobbles-european-commission-brussels-caution/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331334508",
-                "event_code": "195",
-                "cameo_desc": "Employ aerial weapons",
-                "actor1": "UKRAINIAN",
-                "actor2": "RUSSIAN",
-                "actor1_country": "UKR",
-                "actor2_country": "RUS",
-                "geo_lat": 46.4975,
-                "geo_lon": 32.3086,
-                "geo_name": "Dnipro, Ukraine (general), Ukraine"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331526290",
               "title": "SUPREME COURT → RUSSIA : Use conventional military force, not specified below (Russia)",
@@ -1008,6 +975,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336334919",
+              "title": "RUSSIA → CIVILIAN : Use conventional military force, not specified below (Kiev, Ukraine (general), Ukraine)",
+              "title_en": "RUSSIA → CIVILIAN : Use conventional military force, not specified below (Kiev, Ukraine (general), Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / CIVILIAN. Location: Kiev, Ukraine (general), Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / CIVILIAN. Location: Kiev, Ukraine (general), Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "morningstaronline.co.uk",
+              "date": "2026-12-03",
+              "url": "https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336334919",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIA",
+                "actor2": "CIVILIAN",
+                "actor1_country": "RUS",
+                "actor2_country": "nan",
+                "geo_lat": 50.4333,
+                "geo_lon": 30.5167,
+                "geo_name": "Kiev, Ukraine (general), Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336334924",
+              "title": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Russia)",
+              "title_en": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Russia)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "defenseone.com",
+              "date": "2026-12-03",
+              "url": "https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336334924",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIA",
+                "actor2": "UKRAINE",
+                "actor1_country": "RUS",
+                "actor2_country": "UKR",
+                "geo_lat": 60.0,
+                "geo_lon": 100.0,
+                "geo_name": "Russia"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -1782,72 +1815,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331333843",
-              "title": "AFGHANISTAN → nan : Torture (Israel)",
-              "title_en": "AFGHANISTAN → nan : Torture (Israel)",
-              "summary": "GDELT Event: Torture. Actors: AFGHANISTAN / nan. Location: Israel. Goldstein Scale: -9.0. Mentioned in 5 sources.",
-              "summary_en": "GDELT Event: Torture. Actors: AFGHANISTAN / nan. Location: Israel. Goldstein Scale: -9.0. Mentioned in 5 sources.",
-              "source": "gdelt",
-              "source_label": "kyrs.org",
-              "date": "2026-11-03",
-              "url": "https://kyrs.org/show/codepink-radio/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 5,
-                "sources": 1,
-                "articles": 5,
-                "goldstein": -9.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331333843",
-                "event_code": "1822",
-                "cameo_desc": "Torture",
-                "actor1": "AFGHANISTAN",
-                "actor2": "nan",
-                "actor1_country": "AFG",
-                "actor2_country": "nan",
-                "geo_lat": 31.5,
-                "geo_lon": 34.75,
-                "geo_name": "Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331334266",
-              "title": "ISRAEL → IRANIAN : Use conventional military force, not specified below (Michigan, United States)",
-              "title_en": "ISRAEL → IRANIAN : Use conventional military force, not specified below (Michigan, United States)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAEL / IRANIAN. Location: Michigan, United States. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAEL / IRANIAN. Location: Michigan, United States. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "ynetnews.com",
-              "date": "2026-11-03",
-              "url": "https://www.ynetnews.com/article/h1airtwtfg",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331334266",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "ISRAEL",
-                "actor2": "IRANIAN",
-                "actor1_country": "ISR",
-                "actor2_country": "IRN",
-                "geo_lat": 43.3504,
-                "geo_lon": -84.5603,
-                "geo_name": "Michigan, United States"
-              },
-              "admiralty_source": "B",
-              "admiralty_info": 3,
-              "admiralty_code": "B3"
-            },
             {
               "id": "gdelt_1331526261",
               "title": "ISRAELI → ACTIVIST : Physically assault, not specified below (Tel Aviv, Tel Aviv, Israel)",
@@ -3332,6 +3299,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336334737",
+              "title": "ISRAELI → SYRIAN : Use conventional military force, not specified below (Golan Heights, Syria (general), Syria)",
+              "title_en": "ISRAELI → SYRIAN : Use conventional military force, not specified below (Golan Heights, Syria (general), Syria)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / SYRIAN. Location: Golan Heights, Syria (general), Syria. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / SYRIAN. Location: Golan Heights, Syria (general), Syria. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "arabnews.com",
+              "date": "2026-12-03",
+              "url": "https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336334737",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "SYRIAN",
+                "actor1_country": "ISR",
+                "actor2_country": "SYR",
+                "geo_lat": 32.9049,
+                "geo_lon": 35.8072,
+                "geo_name": "Golan Heights, Syria (general), Syria"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -3339,39 +3339,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1331334668",
-              "title": "LOUISIANA → ISRAEL : Arrest, detain, or charge with legal action (Mississippi, United States)",
-              "title_en": "LOUISIANA → ISRAEL : Arrest, detain, or charge with legal action (Mississippi, United States)",
-              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: LOUISIANA / ISRAEL. Location: Mississippi, United States. Goldstein Scale: -5.0. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: LOUISIANA / ISRAEL. Location: Mississippi, United States. Goldstein Scale: -5.0. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "latintimes.com",
-              "date": "2026-11-03",
-              "url": "https://www.latintimes.com/ice-rearrested-immigrants-after-court-ordered-releases-600860",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331334668",
-                "event_code": "173",
-                "cameo_desc": "Arrest, detain, or charge with legal action",
-                "actor1": "LOUISIANA",
-                "actor2": "ISRAEL",
-                "actor1_country": "USA",
-                "actor2_country": "ISR",
-                "geo_lat": 32.7673,
-                "geo_lon": -89.6812,
-                "geo_name": "Mississippi, United States"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331715726",
               "title": "ISRAELI → GERMANY : Expel or deport individuals (Lahav, HaDarom, Israel)",
@@ -4006,39 +3973,6 @@
           "icon": "💬",
           "items": [
             {
-              "id": "gdelt_1331334436",
-              "title": "MALAYSIA → PALESTINIAN : Demonstrate or rally (Malaysia)",
-              "title_en": "MALAYSIA → PALESTINIAN : Demonstrate or rally (Malaysia)",
-              "summary": "GDELT Event: Demonstrate or rally. Actors: MALAYSIA / PALESTINIAN. Location: Malaysia. Goldstein Scale: -6.5. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Demonstrate or rally. Actors: MALAYSIA / PALESTINIAN. Location: Malaysia. Goldstein Scale: -6.5. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "freemalaysiatoday.com",
-              "date": "2026-11-03",
-              "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/04/rights-groups-question-need-for-curbs-on-rohingyas",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -6.5
-              },
-              "gdelt_meta": {
-                "event_id": "1331334436",
-                "event_code": "141",
-                "cameo_desc": "Demonstrate or rally",
-                "actor1": "MALAYSIA",
-                "actor2": "PALESTINIAN",
-                "actor1_country": "MYS",
-                "actor2_country": "PSE",
-                "geo_lat": 2.5,
-                "geo_lon": 112.5,
-                "geo_name": "Malaysia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1331715754",
               "title": "ULTRA ORTHODOX → JERUSALEM : Demonstrate or rally (Jerusalem, Israel (general), Israel)",
               "title_en": "ULTRA ORTHODOX → JERUSALEM : Demonstrate or rally (Jerusalem, Israel (general), Israel)",
@@ -4239,39 +4173,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331334219",
-              "title": "INTERNATIONAL MARITIME ORGANIZATION → nan : Use conventional military force, not specified below (Gulf Of Oman, Iran (general), Iran)",
-              "title_en": "INTERNATIONAL MARITIME ORGANIZATION → nan : Use conventional military force, not specified below (Gulf Of Oman, Iran (general), Iran)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: INTERNATIONAL MARITIME ORGANIZATION / nan. Location: Gulf Of Oman, Iran (general), Iran. Goldstein Scale: -10.0. Mentioned in 5 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: INTERNATIONAL MARITIME ORGANIZATION / nan. Location: Gulf Of Oman, Iran (general), Iran. Goldstein Scale: -10.0. Mentioned in 5 sources.",
-              "source": "gdelt",
-              "source_label": "middle-east-online.com",
-              "date": "2026-11-03",
-              "url": "https://www.middle-east-online.com/en/iran-exempts-ships-four-countries-strait-hormuz-transit-restrictions",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 5,
-                "sources": 1,
-                "articles": 5,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331334219",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "INTERNATIONAL MARITIME ORGANIZATION",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 25.4489,
-                "geo_lon": 57.7939,
-                "geo_name": "Gulf Of Oman, Iran (general), Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1331716115",
               "title": "UNITED STATES → nan : Use conventional military force, not specified below (Iran)",
@@ -6138,6 +6039,40 @@
               "admiralty_info": 3,
               "admiralty_code": "C3",
               "criticality": "background"
+            },
+            {
+              "id": "gdelt_1336334411",
+              "title": "TANKER → ADEN : Fight with artillery and tanks (Singapore)",
+              "title_en": "TANKER → ADEN : Fight with artillery and tanks (Singapore)",
+              "summary": "GDELT Event: Fight with artillery and tanks. Actors: TANKER / ADEN. Location: Singapore. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: TANKER / ADEN. Location: Singapore. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "thehindu.com",
+              "date": "2026-12-03",
+              "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
+              "primary_conflict": "yemen-houthi",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336334411",
+                "event_code": "194",
+                "cameo_desc": "Fight with artillery and tanks",
+                "actor1": "TANKER",
+                "actor2": "ADEN",
+                "actor1_country": "nan",
+                "actor2_country": "YEM",
+                "geo_lat": 1.366667,
+                "geo_lon": 103.8,
+                "geo_name": "Singapore"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
             }
           ]
         },
@@ -6296,6 +6231,40 @@
               "admiralty_info": 3,
               "admiralty_code": "B3",
               "criticality": "background"
+            },
+            {
+              "id": "gdelt_1336334928",
+              "title": "SAUDI ARABIA → SYRIAN : Use conventional military force, not specified below (Kamifurano, Hokkaido, Japan)",
+              "title_en": "SAUDI ARABIA → SYRIAN : Use conventional military force, not specified below (Kamifurano, Hokkaido, Japan)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: SAUDI ARABIA / SYRIAN. Location: Kamifurano, Hokkaido, Japan. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: SAUDI ARABIA / SYRIAN. Location: Kamifurano, Hokkaido, Japan. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "morningstaronline.co.uk",
+              "date": "2026-12-03",
+              "url": "https://morningstaronline.co.uk/article/world-brief-73",
+              "primary_conflict": "syria",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336334928",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "SAUDI ARABIA",
+                "actor2": "SYRIAN",
+                "actor1_country": "SAU",
+                "actor2_country": "SYR",
+                "geo_lat": 43.4556,
+                "geo_lon": 142.469,
+                "geo_name": "Kamifurano, Hokkaido, Japan"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
             }
           ]
         },
@@ -6433,13 +6402,13 @@
     }
   },
   "stats": {
-    "total_items": 182,
+    "total_items": 181,
     "sources": {
-      "gdelt": 182
+      "gdelt": 181
     },
     "date_range": {
-      "from": "2026-11-03",
-      "to": "2026-12-02"
+      "from": "2026-11-04",
+      "to": "2026-12-03"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",

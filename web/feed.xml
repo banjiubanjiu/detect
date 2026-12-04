@@ -5,8 +5,28 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:37:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:35:14 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[俄乌战争] RUSSIA → nan : Use conventional military force, not specified below (Russia)</title>
+      <link>https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/</link>
+      <description>GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / nan. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.</description>
+      <guid isPermaLink="true">https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>俄乌战争</category>
+      <category>军事动态</category>
+      <source url="https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/">article.wn.com</source>
+    </item>
+    <item>
+      <title>[巴以冲突] ISRAEL → nan : Impose administrative sanctions, not specified below (Givat Haviva, H_efa, Israel)</title>
+      <link>https://washingtonjewishweek.com/adas-israels-sami-jinich-envisions-a-peaceful-future-in-the-middle-east/</link>
+      <description>GDELT Event: Impose administrative sanctions, not specified below. Actors: ISRAEL / nan. Location: Givat Haviva, H_efa, Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.</description>
+      <guid isPermaLink="true">https://washingtonjewishweek.com/adas-israels-sami-jinich-envisions-a-peaceful-future-in-the-middle-east/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>巴以冲突</category>
+      <category>外交谈判</category>
+      <source url="https://washingtonjewishweek.com/adas-israels-sami-jinich-envisions-a-peaceful-future-in-the-middle-east/">washingtonjewishweek.com</source>
+    </item>
     <item>
       <title>[巴以冲突] ISRAEL → LEBANON : Assassinate (Beirut, Beyrouth, Lebanon)</title>
       <link>https://www.theyeshivaworld.com/news/israel-news/2630893/beirut-tensions-hezbollah-supporters-protest-as-cabinet-weighs-referral-of-explosives-truck-case.html</link>
@@ -486,26 +506,6 @@
       <category>巴以冲突</category>
       <category>军事动态</category>
       <source url="https://www.middleeasteye.net/live-blog/live-blog-update/israel-carries-out-more-demolitions-southern-lebanon">middleeasteye.net</source>
-    </item>
-    <item>
-      <title>[巴以冲突] ULTRA ORTHODOX → ISRAELI : Use conventional military force, not specified below (Jerusalem, Israel (general), Israel)</title>
-      <link>https://english.news.cn/20261123/9c75639515794975aec0de309c6af5a8/c.html</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: ULTRA ORTHODOX / ISRAELI. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.</description>
-      <guid isPermaLink="true">https://english.news.cn/20261123/9c75639515794975aec0de309c6af5a8/c.html</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://english.news.cn/20261123/9c75639515794975aec0de309c6af5a8/c.html">english.news.cn</source>
-    </item>
-    <item>
-      <title>[巴以冲突] WORKER → ISRAELI : Fight with small arms and light weapons (Jordan Valley, Israel (general), Israel)</title>
-      <link>https://www.middleeasteye.net/live-blog/live-blog-update/workers-shot-villagers-trapped-israeli-forces-and-settlers-attack</link>
-      <description>GDELT Event: Fight with small arms and light weapons. Actors: WORKER / ISRAELI. Location: Jordan Valley, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 5 sources.</description>
-      <guid isPermaLink="true">https://www.middleeasteye.net/live-blog/live-blog-update/workers-shot-villagers-trapped-israeli-forces-and-settlers-attack</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.middleeasteye.net/live-blog/live-blog-update/workers-shot-villagers-trapped-israeli-forces-and-settlers-attack">middleeasteye.net</source>
     </item>
   </channel>
 </rss>
