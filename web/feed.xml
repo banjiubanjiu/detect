@@ -5,8 +5,58 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:35:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:26:50 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[俄乌战争] RUSSIA → CIVILIAN : Use conventional military force, not specified below (Kiev, Ukraine (general), Ukraine)</title>
+      <link>https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev</link>
+      <description>GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / CIVILIAN. Location: Kiev, Ukraine (general), Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.</description>
+      <guid isPermaLink="true">https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>俄乌战争</category>
+      <category>军事动态</category>
+      <source url="https://morningstaronline.co.uk/article/more-russian-attacks-ukraine-kill-least-kiev">morningstaronline.co.uk</source>
+    </item>
+    <item>
+      <title>[俄乌战争] RUSSIA → UKRAINE : Use conventional military force, not specified below (Russia)</title>
+      <link>https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/</link>
+      <description>GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.</description>
+      <guid isPermaLink="true">https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>俄乌战争</category>
+      <category>军事动态</category>
+      <source url="https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/">defenseone.com</source>
+    </item>
+    <item>
+      <title>[巴以冲突] ISRAELI → SYRIAN : Use conventional military force, not specified below (Golan Heights, Syria (general), Syria)</title>
+      <link>https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144</link>
+      <description>GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / SYRIAN. Location: Golan Heights, Syria (general), Syria. Goldstein Scale: -10.0. Mentioned in 6 sources.</description>
+      <guid isPermaLink="true">https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>巴以冲突</category>
+      <category>军事动态</category>
+      <source url="https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144">arabnews.com</source>
+    </item>
+    <item>
+      <title>[也门/胡塞武装] TANKER → ADEN : Fight with artillery and tanks (Singapore)</title>
+      <link>https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece</link>
+      <description>GDELT Event: Fight with artillery and tanks. Actors: TANKER / ADEN. Location: Singapore. Goldstein Scale: -10.0. Mentioned in 4 sources.</description>
+      <guid isPermaLink="true">https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>也门/胡塞武装</category>
+      <category>军事动态</category>
+      <source url="https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece">thehindu.com</source>
+    </item>
+    <item>
+      <title>[叙利亚局势] SAUDI ARABIA → SYRIAN : Use conventional military force, not specified below (Kamifurano, Hokkaido, Japan)</title>
+      <link>https://morningstaronline.co.uk/article/world-brief-73</link>
+      <description>GDELT Event: Use conventional military force, not specified below. Actors: SAUDI ARABIA / SYRIAN. Location: Kamifurano, Hokkaido, Japan. Goldstein Scale: -10.0. Mentioned in 10 sources.</description>
+      <guid isPermaLink="true">https://morningstaronline.co.uk/article/world-brief-73</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>叙利亚局势</category>
+      <category>军事动态</category>
+      <source url="https://morningstaronline.co.uk/article/world-brief-73">morningstaronline.co.uk</source>
+    </item>
     <item>
       <title>[俄乌战争] RUSSIA → nan : Use conventional military force, not specified below (Russia)</title>
       <link>https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/</link>
@@ -456,56 +506,6 @@
       <category>美伊对峙</category>
       <category>军事动态</category>
       <source url="https://www.theepochtimes.com/world/trump-says-iranian-missile-and-drone-attacks-have-spiked-since-midterm-elections-6128203">theepochtimes.com</source>
-    </item>
-    <item>
-      <title>[美伊对峙] nan → IRAN : Use conventional military force, not specified below (Canada)</title>
-      <link>https://www.cambridgetimes.ca/news/ontario-gas-price-prediction-for-nov-25/article_84cc91d7-657b-57e9-a8ec-70db173102b0.html</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: nan / IRAN. Location: Canada. Goldstein Scale: -10.0. Mentioned in 8 sources.</description>
-      <guid isPermaLink="true">https://www.cambridgetimes.ca/news/ontario-gas-price-prediction-for-nov-25/article_84cc91d7-657b-57e9-a8ec-70db173102b0.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>美伊对峙</category>
-      <category>军事动态</category>
-      <source url="https://www.cambridgetimes.ca/news/ontario-gas-price-prediction-for-nov-25/article_84cc91d7-657b-57e9-a8ec-70db173102b0.html">cambridgetimes.ca</source>
-    </item>
-    <item>
-      <title>[美伊对峙] nan → CALGARY : Arrest, detain, or charge with legal action (Larak Island, Hormozgan, Iran)</title>
-      <link>https://calgarysun.com/news/three-calgary-police-officers-charged-with-manslaughter-in-connection-with-the-death-of-blood-tribe-man-two-years-ago</link>
-      <description>GDELT Event: Arrest, detain, or charge with legal action. Actors: nan / CALGARY. Location: Larak Island, Hormozgan, Iran. Goldstein Scale: -5.0. Mentioned in 6 sources.</description>
-      <guid isPermaLink="true">https://calgarysun.com/news/three-calgary-police-officers-charged-with-manslaughter-in-connection-with-the-death-of-blood-tribe-man-two-years-ago</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>美伊对峙</category>
-      <category>外交谈判</category>
-      <source url="https://calgarysun.com/news/three-calgary-police-officers-charged-with-manslaughter-in-connection-with-the-death-of-blood-tribe-man-two-years-ago">calgarysun.com</source>
-    </item>
-    <item>
-      <title>[俄乌战争] RUSSIA → FINLAND : Occupy territory (Moscow, Moskva, Russia)</title>
-      <link>https://www.rferl.org/a/lindberg-finland-sparta-russia-ukraine-war-europe/33903620.html</link>
-      <description>GDELT Event: Occupy territory. Actors: RUSSIA / FINLAND. Location: Moscow, Moskva, Russia. Goldstein Scale: -9.5. Mentioned in 4 sources.</description>
-      <guid isPermaLink="true">https://www.rferl.org/a/lindberg-finland-sparta-russia-ukraine-war-europe/33903620.html</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>俄乌战争</category>
-      <category>军事动态</category>
-      <source url="https://www.rferl.org/a/lindberg-finland-sparta-russia-ukraine-war-europe/33903620.html">rferl.org</source>
-    </item>
-    <item>
-      <title>[巴以冲突] nan → FIREFIGHTER : Use conventional military force, not specified below (Bethlehem, West Bank (general), West Bank)</title>
-      <link>https://www.mcall.com/2026/11/22/crews-responding-to-fire-in-allentown/</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: nan / FIREFIGHTER. Location: Bethlehem, West Bank (general), West Bank. Goldstein Scale: -10.0. Mentioned in 10 sources.</description>
-      <guid isPermaLink="true">https://www.mcall.com/2026/11/22/crews-responding-to-fire-in-allentown/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.mcall.com/2026/11/22/crews-responding-to-fire-in-allentown/">mcall.com</source>
-    </item>
-    <item>
-      <title>[巴以冲突] ISRAELI → LEBANON : Conduct suicide, car, or other non-military bombing, not spec below (Kfar Tibnit, Nabatî, Lebanon)</title>
-      <link>https://www.middleeasteye.net/live-blog/live-blog-update/israel-carries-out-more-demolitions-southern-lebanon</link>
-      <description>GDELT Event: Conduct suicide, car, or other non-military bombing, not spec below. Actors: ISRAELI / LEBANON. Location: Kfar Tibnit, Nabatî, Lebanon. Goldstein Scale: -10.0. Mentioned in 8 sources.</description>
-      <guid isPermaLink="true">https://www.middleeasteye.net/live-blog/live-blog-update/israel-carries-out-more-demolitions-southern-lebanon</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.middleeasteye.net/live-blog/live-blog-update/israel-carries-out-more-demolitions-southern-lebanon">middleeasteye.net</source>
     </item>
   </channel>
 </rss>
