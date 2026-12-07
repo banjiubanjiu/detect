@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:30:10+00:00Z",
+  "updated_at": "2026-12-07T18:51:00+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331897990",
-              "title": "FINLAND → RUSSIAN : Impose blockade, restrict movement (Finland)",
-              "title_en": "FINLAND → RUSSIAN : Impose blockade, restrict movement (Finland)",
-              "summary": "GDELT Event: Impose blockade, restrict movement. Actors: FINLAND / RUSSIAN. Location: Finland. Goldstein Scale: -9.5. Mentioned in 3 sources.",
-              "summary_en": "GDELT Event: Impose blockade, restrict movement. Actors: FINLAND / RUSSIAN. Location: Finland. Goldstein Scale: -9.5. Mentioned in 3 sources.",
-              "source": "gdelt",
-              "source_label": "news.az",
-              "date": "2026-11-06",
-              "url": "https://news.az/news/finland-considers-tighter-entry-rules-for-russian-athletes",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 3,
-                "sources": 1,
-                "articles": 3,
-                "goldstein": -9.5
-              },
-              "gdelt_meta": {
-                "event_id": "1331897990",
-                "event_code": "191",
-                "cameo_desc": "Impose blockade, restrict movement",
-                "actor1": "FINLAND",
-                "actor2": "RUSSIAN",
-                "actor1_country": "FIN",
-                "actor2_country": "RUS",
-                "geo_lat": 64.0,
-                "geo_lon": 26.0,
-                "geo_name": "Finland"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332018939",
               "title": "RUSSIA → nan : Fight with small arms and light weapons (Hollywood, California, United States)",
@@ -942,6 +909,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336739756",
+              "title": "RUSSIAN → UKRAINE : Use conventional military force, not specified below (London, London, City of, United Kingdom)",
+              "title_en": "RUSSIAN → UKRAINE : Use conventional military force, not specified below (London, London, City of, United Kingdom)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / UKRAINE. Location: London, London, City of, United Kingdom. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / UKRAINE. Location: London, London, City of, United Kingdom. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "bignewsnetwork.com",
+              "date": "2026-12-06",
+              "url": "http://www.bignewsnetwork.com/news/279487399/zelenskyy-in-uk-to-bolster-support-after-calling-out-trump-on-putin",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336739756",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIAN",
+                "actor2": "UKRAINE",
+                "actor1_country": "RUS",
+                "actor2_country": "UKR",
+                "geo_lat": 51.5,
+                "geo_lon": -0.116667,
+                "geo_name": "London, London, City of, United Kingdom"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -949,39 +949,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1331898269",
-              "title": "RUSSIA → MALE : Impose administrative sanctions, not specified below (Moscow, Moskva, Russia)",
-              "title_en": "RUSSIA → MALE : Impose administrative sanctions, not specified below (Moscow, Moskva, Russia)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: RUSSIA / MALE. Location: Moscow, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: RUSSIA / MALE. Location: Moscow, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "tribune.com.pk",
-              "date": "2026-11-06",
-              "url": "https://tribune.com.pk/story/2639092/newsroom-bomb-threats-add-to-euro-flight-hoaxes",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331898269",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "RUSSIA",
-                "actor2": "MALE",
-                "actor1_country": "RUS",
-                "actor2_country": "MDV",
-                "geo_lat": 55.7522,
-                "geo_lon": 37.6156,
-                "geo_name": "Moscow, Moskva, Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332120835",
               "title": "NEWS OUTLET → UKRAINE : Impose restrictions on freedoms of speech and expression (Donbas, Ukraine (general), Ukraine)",
@@ -3266,6 +3233,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336739626",
+              "title": "ULTRA ORTHODOX → nan : Use conventional military force, not specified below (Eilat, HaDarom, Israel)",
+              "title_en": "ULTRA ORTHODOX → nan : Use conventional military force, not specified below (Eilat, HaDarom, Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ULTRA ORTHODOX / nan. Location: Eilat, HaDarom, Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ULTRA ORTHODOX / nan. Location: Eilat, HaDarom, Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "pjmedia.com",
+              "date": "2026-12-06",
+              "url": "https://pjmedia.com/matt-margolis/2026/12/06/if-this-is-true-netanyahu-may-be-ousted-this-week-n4960104",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336739626",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ULTRA ORTHODOX",
+                "actor2": "nan",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 29.558,
+                "geo_lon": 34.9482,
+                "geo_name": "Eilat, HaDarom, Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4174,39 +4174,6 @@
           "icon": "⚔️",
           "items": [
             {
-              "id": "gdelt_1331898248",
-              "title": "PAKISTAN → TEHRAN : Use conventional military force, not specified below (Kartarpur, Punjab, Pakistan)",
-              "title_en": "PAKISTAN → TEHRAN : Use conventional military force, not specified below (Kartarpur, Punjab, Pakistan)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: PAKISTAN / TEHRAN. Location: Kartarpur, Punjab, Pakistan. Goldstein Scale: -10.0. Mentioned in 7 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: PAKISTAN / TEHRAN. Location: Kartarpur, Punjab, Pakistan. Goldstein Scale: -10.0. Mentioned in 7 sources.",
-              "source": "gdelt",
-              "source_label": "tribune.com.pk",
-              "date": "2026-11-06",
-              "url": "https://tribune.com.pk/story/2639098/pakistan-says-us-midterm-results-wont-unravel-ties",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 7,
-                "sources": 1,
-                "articles": 7,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331898248",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "PAKISTAN",
-                "actor2": "TEHRAN",
-                "actor1_country": "PAK",
-                "actor2_country": "IRN",
-                "geo_lat": 30.9167,
-                "geo_lon": 72.7833,
-                "geo_name": "Kartarpur, Punjab, Pakistan"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1332120951",
               "title": "TERRORIST → IRAN : Use conventional military force, not specified below (Sulaymaniyah, As Sulaymaniyah, Iraq)",
               "title_en": "TERRORIST → IRAN : Use conventional military force, not specified below (Sulaymaniyah, As Sulaymaniyah, Iraq)",
@@ -4964,6 +4931,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336739605",
+              "title": "IRANIAN → THE US : Fight with artillery and tanks (Tehran, Tehran, Iran)",
+              "title_en": "IRANIAN → THE US : Fight with artillery and tanks (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Fight with artillery and tanks. Actors: IRANIAN / THE US. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: IRANIAN / THE US. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "aol.co.uk",
+              "date": "2026-12-06",
+              "url": "https://www.aol.co.uk/articles/f-16-fighter-jet-downed-232157000.html",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336739605",
+                "event_code": "194",
+                "cameo_desc": "Fight with artillery and tanks",
+                "actor1": "IRANIAN",
+                "actor2": "THE US",
+                "actor1_country": "IRN",
+                "actor2_country": "USA",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4971,72 +4971,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1331897923",
-              "title": "VOTER → nan : Impose administrative sanctions, not specified below (Iran)",
-              "title_en": "VOTER → nan : Impose administrative sanctions, not specified below (Iran)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: VOTER / nan. Location: Iran. Goldstein Scale: -5.0. Mentioned in 7 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: VOTER / nan. Location: Iran. Goldstein Scale: -5.0. Mentioned in 7 sources.",
-              "source": "gdelt",
-              "source_label": "tribune.com.pk",
-              "date": "2026-11-06",
-              "url": "https://tribune.com.pk/story/2639033/message-hiding-in-plain-sight",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 7,
-                "sources": 1,
-                "articles": 7,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331897923",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "VOTER",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 32.0,
-                "geo_lon": 53.0,
-                "geo_name": "Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1331898036",
-              "title": "MAYOR → nan : Impose administrative sanctions, not specified below (Iran)",
-              "title_en": "MAYOR → nan : Impose administrative sanctions, not specified below (Iran)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: MAYOR / nan. Location: Iran. Goldstein Scale: -5.0. Mentioned in 3 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: MAYOR / nan. Location: Iran. Goldstein Scale: -5.0. Mentioned in 3 sources.",
-              "source": "gdelt",
-              "source_label": "montrealgazette.com",
-              "date": "2026-11-06",
-              "url": "https://montrealgazette.com/news/hampstead-mayor-jeremy-levi-sanctioned-fined/",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 3,
-                "sources": 1,
-                "articles": 3,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331898036",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "MAYOR",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 32.0,
-                "geo_lon": 53.0,
-                "geo_name": "Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332120822",
               "title": "SENATE → PRESIDENT : Arrest, detain, or charge with legal action (Iran)",
@@ -5329,6 +5263,39 @@
                 "geo_lat": 35.75,
                 "geo_lon": 51.5148,
                 "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336739452",
+              "title": "BAHRAIN → FARS NEWS : Destroy property (Bahrain)",
+              "title_en": "BAHRAIN → FARS NEWS : Destroy property (Bahrain)",
+              "summary": "GDELT Event: Destroy property. Actors: BAHRAIN / FARS NEWS. Location: Bahrain. Goldstein Scale: -9.2. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Destroy property. Actors: BAHRAIN / FARS NEWS. Location: Bahrain. Goldstein Scale: -9.2. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "maritime-executive.com",
+              "date": "2026-12-06",
+              "url": "https://maritime-executive.com/article/iran-claims-to-have-captured-a-saronic-corsair-sea-drone",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -9.2
+              },
+              "gdelt_meta": {
+                "event_id": "1336739452",
+                "event_code": "1712",
+                "cameo_desc": "Destroy property",
+                "actor1": "BAHRAIN",
+                "actor2": "FARS NEWS",
+                "actor1_country": "BHR",
+                "actor2_country": "IRN",
+                "geo_lat": 26.0,
+                "geo_lon": 50.5,
+                "geo_name": "Bahrain"
               },
               "admiralty_source": "C",
               "admiralty_info": 3,
@@ -5633,40 +5600,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1331898192",
-              "title": "MEDIA → CIVILIAN : Fight with artillery and tanks (Jawf, Abyan, Yemen)",
-              "title_en": "MEDIA → CIVILIAN : Fight with artillery and tanks (Jawf, Abyan, Yemen)",
-              "summary": "GDELT Event: Fight with artillery and tanks. Actors: MEDIA / CIVILIAN. Location: Jawf, Abyan, Yemen. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: MEDIA / CIVILIAN. Location: Jawf, Abyan, Yemen. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "nbcnews.com",
-              "date": "2026-11-06",
-              "url": "https://www.nbcnews.com/world/yemen/airstrikes-market-southwestern-yemen-kill-least-30-houthis-say-rcna607908",
-              "primary_conflict": "yemen-houthi",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1331898192",
-                "event_code": "194",
-                "cameo_desc": "Fight with artillery and tanks",
-                "actor1": "MEDIA",
-                "actor2": "CIVILIAN",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 13.8378,
-                "geo_lon": 45.8349,
-                "geo_name": "Jawf, Abyan, Yemen"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3",
-              "criticality": "background"
-            },
             {
               "id": "gdelt_1332018864",
               "title": "HEALTH MINIST → YEMEN : Employ aerial weapons (Sanaa, Sana', Yemen)",
@@ -6402,13 +6335,13 @@
     }
   },
   "stats": {
-    "total_items": 181,
+    "total_items": 179,
     "sources": {
-      "gdelt": 181
+      "gdelt": 179
     },
     "date_range": {
-      "from": "2026-11-06",
-      "to": "2026-12-05"
+      "from": "2026-11-07",
+      "to": "2026-12-06"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
