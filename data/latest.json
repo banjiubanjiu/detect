@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:51:00+00:00Z",
+  "updated_at": "2026-12-08T17:57:12+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1332018939",
-              "title": "RUSSIA → nan : Fight with small arms and light weapons (Hollywood, California, United States)",
-              "title_en": "RUSSIA → nan : Fight with small arms and light weapons (Hollywood, California, United States)",
-              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: RUSSIA / nan. Location: Hollywood, California, United States. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: RUSSIA / nan. Location: Hollywood, California, United States. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "collider.com",
-              "date": "2026-11-07",
-              "url": "https://collider.com/tom-hanks-hbo-from-the-earth-to-the-moon-miniseries/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332018939",
-                "event_code": "193",
-                "cameo_desc": "Fight with small arms and light weapons",
-                "actor1": "RUSSIA",
-                "actor2": "nan",
-                "actor1_country": "RUS",
-                "actor2_country": "nan",
-                "geo_lat": 34.0983,
-                "geo_lon": -118.327,
-                "geo_name": "Hollywood, California, United States"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332685747",
               "title": "RUSSIA → ABU DHABI : Use conventional military force, not specified below (Odesa, Odes'ka Oblast, Ukraine)",
@@ -1684,39 +1651,6 @@
           "icon": "⚔️",
           "items": [
             {
-              "id": "gdelt_1332018992",
-              "title": "THE US → IRANIAN : Use conventional military force, not specified below (Israel)",
-              "title_en": "THE US → IRANIAN : Use conventional military force, not specified below (Israel)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: THE US / IRANIAN. Location: Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: THE US / IRANIAN. Location: Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "nypost.com",
-              "date": "2026-11-07",
-              "url": "https://nypost.com/2026/11/07/world-news/trump-confirms-fresh-us-strike-on-iran-defenses/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332018992",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "THE US",
-                "actor2": "IRANIAN",
-                "actor1_country": "USA",
-                "actor2_country": "IRN",
-                "geo_lat": 31.5,
-                "geo_lon": 34.75,
-                "geo_name": "Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1332290236",
               "title": "POLAND → HOSPITAL : Fight with small arms and light weapons (Israel)",
               "title_en": "POLAND → HOSPITAL : Fight with small arms and light weapons (Israel)",
@@ -3273,39 +3207,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1332018806",
-              "title": "CRIMINAL → nan : Arrest, detain, or charge with legal action (Israel)",
-              "title_en": "CRIMINAL → nan : Arrest, detain, or charge with legal action (Israel)",
-              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: CRIMINAL / nan. Location: Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: CRIMINAL / nan. Location: Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "huntnewsnu.com",
-              "date": "2026-11-07",
-              "url": "https://huntnewsnu.com/94826/primary-homepage/ydsa-discusses-immigration-demonstration-policies-at-town-hall-meeting-following-democratic-midterm-sweep/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332018806",
-                "event_code": "173",
-                "cameo_desc": "Arrest, detain, or charge with legal action",
-                "actor1": "CRIMINAL",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 31.5,
-                "geo_lon": 34.75,
-                "geo_name": "Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332289957",
               "title": "FINLAND → CHRISTIAN : Arrest, detain, or charge with legal action (Israel)",
@@ -4964,6 +4865,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336908638",
+              "title": "KUWAITI → AMERICAN : Fight with small arms and light weapons (Tehran, Tehran, Iran)",
+              "title_en": "KUWAITI → AMERICAN : Fight with small arms and light weapons (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: KUWAITI / AMERICAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: KUWAITI / AMERICAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "naturalnews.com",
+              "date": "2026-12-07",
+              "url": "https://www.naturalnews.com/2026-12-07-pentagon-friendly-fire-aircraft-hormuz.html",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336908638",
+                "event_code": "193",
+                "cameo_desc": "Fight with small arms and light weapons",
+                "actor1": "KUWAITI",
+                "actor2": "AMERICAN",
+                "actor1_country": "KWT",
+                "actor2_country": "USA",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -5300,47 +5234,46 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1336908725",
+              "title": "PAKISTAN → IRAN : Impose administrative sanctions, not specified below (Reko Diq, Balochistan, Pakistan)",
+              "title_en": "PAKISTAN → IRAN : Impose administrative sanctions, not specified below (Reko Diq, Balochistan, Pakistan)",
+              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: PAKISTAN / IRAN. Location: Reko Diq, Balochistan, Pakistan. Goldstein Scale: -5.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: PAKISTAN / IRAN. Location: Reko Diq, Balochistan, Pakistan. Goldstein Scale: -5.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "arabnews.com",
+              "date": "2026-12-07",
+              "url": "https://www.arabnews.com/world/un-security-council-condemns-deadly-militant-assault-on-pakistans-reko-diq-mine-3015592",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1336908725",
+                "event_code": "172",
+                "cameo_desc": "Impose administrative sanctions, not specified below",
+                "actor1": "PAKISTAN",
+                "actor2": "IRAN",
+                "actor1_country": "PAK",
+                "actor2_country": "IRN",
+                "geo_lat": 28.9764,
+                "geo_lon": 62.4345,
+                "geo_name": "Reko Diq, Balochistan, Pakistan"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
         "opinion": {
           "label": "舆论热点",
           "icon": "💬",
-          "items": [
-            {
-              "id": "gdelt_1332018885",
-              "title": "IRANIAN → PRESIDENT : Demonstrate or rally (Qeshm, Kordestan, Iran)",
-              "title_en": "IRANIAN → PRESIDENT : Demonstrate or rally (Qeshm, Kordestan, Iran)",
-              "summary": "GDELT Event: Demonstrate or rally. Actors: IRANIAN / PRESIDENT. Location: Qeshm, Kordestan, Iran. Goldstein Scale: -6.5. Mentioned in 8 sources.",
-              "summary_en": "GDELT Event: Demonstrate or rally. Actors: IRANIAN / PRESIDENT. Location: Qeshm, Kordestan, Iran. Goldstein Scale: -6.5. Mentioned in 8 sources.",
-              "source": "gdelt",
-              "source_label": "aol.co.uk",
-              "date": "2026-11-07",
-              "url": "https://www.aol.co.uk/articles/donald-trump-insists-total-control-225448000.html",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 8,
-                "sources": 1,
-                "articles": 8,
-                "goldstein": -6.5
-              },
-              "gdelt_meta": {
-                "event_id": "1332018885",
-                "event_code": "141",
-                "cameo_desc": "Demonstrate or rally",
-                "actor1": "IRANIAN",
-                "actor2": "PRESIDENT",
-                "actor1_country": "IRN",
-                "actor2_country": "nan",
-                "geo_lat": 35.4421,
-                "geo_lon": 47.3506,
-                "geo_name": "Qeshm, Kordestan, Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            }
-          ]
+          "items": []
         },
         "video": {
           "label": "视频报道",
@@ -5600,40 +5533,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1332018864",
-              "title": "HEALTH MINIST → YEMEN : Employ aerial weapons (Sanaa, Sana', Yemen)",
-              "title_en": "HEALTH MINIST → YEMEN : Employ aerial weapons (Sanaa, Sana', Yemen)",
-              "summary": "GDELT Event: Employ aerial weapons. Actors: HEALTH MINIST / YEMEN. Location: Sanaa, Sana', Yemen. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Employ aerial weapons. Actors: HEALTH MINIST / YEMEN. Location: Sanaa, Sana', Yemen. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "al-monitor.com",
-              "date": "2026-11-07",
-              "url": "https://www.al-monitor.com/originals/2026/11/houthi-run-health-ministry-says-airstrikes-it-blames-saudi-arabia-kill-27-near",
-              "primary_conflict": "yemen-houthi",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332018864",
-                "event_code": "195",
-                "cameo_desc": "Employ aerial weapons",
-                "actor1": "HEALTH MINIST",
-                "actor2": "YEMEN",
-                "actor1_country": "nan",
-                "actor2_country": "YEM",
-                "geo_lat": 15.3547,
-                "geo_lon": 44.2067,
-                "geo_name": "Sanaa, Sana', Yemen"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3",
-              "criticality": "background"
-            },
             {
               "id": "gdelt_1332120937",
               "title": "SAUDI → SANAA : Fight with small arms and light weapons (Riyadh, Ar Riya?, Saudi Arabia)",
@@ -6335,13 +6234,13 @@
     }
   },
   "stats": {
-    "total_items": 179,
+    "total_items": 176,
     "sources": {
-      "gdelt": 179
+      "gdelt": 176
     },
     "date_range": {
-      "from": "2026-11-07",
-      "to": "2026-12-06"
+      "from": "2026-11-08",
+      "to": "2026-12-07"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
