@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:07:18+00:00Z",
+  "updated_at": "2026-12-12T21:52:01+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1332685747",
-              "title": "RUSSIA → ABU DHABI : Use conventional military force, not specified below (Odesa, Odes'ka Oblast, Ukraine)",
-              "title_en": "RUSSIA → ABU DHABI : Use conventional military force, not specified below (Odesa, Odes'ka Oblast, Ukraine)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / ABU DHABI. Location: Odesa, Odes'ka Oblast, Ukraine. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / ABU DHABI. Location: Odesa, Odes'ka Oblast, Ukraine. Goldstein Scale: -10.0. Mentioned in 4 sources.",
-              "source": "gdelt",
-              "source_label": "al-monitor.com",
-              "date": "2026-11-11",
-              "url": "https://www.al-monitor.com/originals/2026/11/russia-ukraine-reach-deal-prisoner-swap-us-says-lack-trust-holds-back-talks",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 4,
-                "sources": 1,
-                "articles": 4,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332685747",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "RUSSIA",
-                "actor2": "ABU DHABI",
-                "actor1_country": "RUS",
-                "actor2_country": "ARE",
-                "geo_lat": 46.4639,
-                "geo_lon": 30.7386,
-                "geo_name": "Odesa, Odes'ka Oblast, Ukraine"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332883617",
               "title": "UKRAINE → HUNTER : Fight with small arms and light weapons (Kyiv, Kyyiv, Misto, Ukraine)",
@@ -1041,6 +1008,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1337637827",
+              "title": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "title_en": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "oann.com",
+              "date": "2026-12-11",
+              "url": "https://www.oann.com/newsroom/trump-putin-agreed-to-2-holiday-ceasefires-with-ukraine/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1337637827",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIA",
+                "actor2": "UKRAINE",
+                "actor1_country": "RUS",
+                "actor2_country": "UKR",
+                "geo_lat": 50.4333,
+                "geo_lon": 30.5167,
+                "geo_name": "Kyiv, Kyyiv, Misto, Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -1505,6 +1505,39 @@
                 "geo_lat": 60.0,
                 "geo_lon": 100.0,
                 "geo_name": "Russia"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1337637401",
+              "title": "POLICE → JEWISH : Arrest, detain, or charge with legal action (Petersburg, Sankt-Peterburg, Russia)",
+              "title_en": "POLICE → JEWISH : Arrest, detain, or charge with legal action (Petersburg, Sankt-Peterburg, Russia)",
+              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: POLICE / JEWISH. Location: Petersburg, Sankt-Peterburg, Russia. Goldstein Scale: -5.0. Mentioned in 20 sources.",
+              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: POLICE / JEWISH. Location: Petersburg, Sankt-Peterburg, Russia. Goldstein Scale: -5.0. Mentioned in 20 sources.",
+              "source": "gdelt",
+              "source_label": "cedarnews.net",
+              "date": "2026-12-11",
+              "url": "https://cedarnews.net/newstasks/1271334/st-pete-arrest-police-man-connection-arson/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 20,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1337637401",
+                "event_code": "173",
+                "cameo_desc": "Arrest, detain, or charge with legal action",
+                "actor1": "POLICE",
+                "actor2": "JEWISH",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 59.8944,
+                "geo_lon": 30.2642,
+                "geo_name": "Petersburg, Sankt-Peterburg, Russia"
               },
               "admiralty_source": "C",
               "admiralty_info": 3,
@@ -3134,6 +3167,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1337637807",
+              "title": "PALESTINIAN → PARTY LEADER : Physically assault, not specified below (Gaza Strip)",
+              "title_en": "PALESTINIAN → PARTY LEADER : Physically assault, not specified below (Gaza Strip)",
+              "summary": "GDELT Event: Physically assault, not specified below. Actors: PALESTINIAN / PARTY LEADER. Location: Gaza Strip. Goldstein Scale: -9.5. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Physically assault, not specified below. Actors: PALESTINIAN / PARTY LEADER. Location: Gaza Strip. Goldstein Scale: -9.5. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "commondreams.org",
+              "date": "2026-12-11",
+              "url": "https://www.commondreams.org/tag/gadi-eisenkot",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -9.5
+              },
+              "gdelt_meta": {
+                "event_id": "1337637807",
+                "event_code": "182",
+                "cameo_desc": "Physically assault, not specified below",
+                "actor1": "PALESTINIAN",
+                "actor2": "PARTY LEADER",
+                "actor1_country": "PSE",
+                "actor2_country": "nan",
+                "geo_lat": 31.425074,
+                "geo_lon": 34.373398,
+                "geo_name": "Gaza Strip"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1337637351",
+              "title": "PRODUCER → nan : Assassinate (Gaza, Israel (general), Israel)",
+              "title_en": "PRODUCER → nan : Assassinate (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Assassinate. Actors: PRODUCER / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Assassinate. Actors: PRODUCER / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "rawstory.com",
+              "date": "2026-12-11",
+              "url": "https://www.rawstory.com/bari-weiss-2678700749/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1337637351",
+                "event_code": "186",
+                "cameo_desc": "Assassinate",
+                "actor1": "PRODUCER",
+                "actor2": "nan",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3808,39 +3907,6 @@
           "icon": "💬",
           "items": [
             {
-              "id": "gdelt_1332685631",
-              "title": "COUNSEL → nan : Demonstrate or rally (Israel)",
-              "title_en": "COUNSEL → nan : Demonstrate or rally (Israel)",
-              "summary": "GDELT Event: Demonstrate or rally. Actors: COUNSEL / nan. Location: Israel. Goldstein Scale: -6.5. Mentioned in 3 sources.",
-              "summary_en": "GDELT Event: Demonstrate or rally. Actors: COUNSEL / nan. Location: Israel. Goldstein Scale: -6.5. Mentioned in 3 sources.",
-              "source": "gdelt",
-              "source_label": "jns.org",
-              "date": "2026-11-11",
-              "url": "https://www.jns.org/news/u-s-news/lawfare-project-asks-treasury-to-investigate-philadelphia-dsa-over-alleged-sanctions-violations",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 3,
-                "sources": 1,
-                "articles": 3,
-                "goldstein": -6.5
-              },
-              "gdelt_meta": {
-                "event_id": "1332685631",
-                "event_code": "141",
-                "cameo_desc": "Demonstrate or rally",
-                "actor1": "COUNSEL",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 31.5,
-                "geo_lon": 34.75,
-                "geo_name": "Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1333474430",
               "title": "ISRAELI → nan : Demonstrate or rally (Israel)",
               "title_en": "ISRAELI → nan : Demonstrate or rally (Israel)",
@@ -4074,39 +4140,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1332685598",
-              "title": "IRANIAN → nan : Fight with small arms and light weapons (Shahed, Fars, Iran)",
-              "title_en": "IRANIAN → nan : Fight with small arms and light weapons (Shahed, Fars, Iran)",
-              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: IRANIAN / nan. Location: Shahed, Fars, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: IRANIAN / nan. Location: Shahed, Fars, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "dailymail.com",
-              "date": "2026-11-11",
-              "url": "https://www.dailymail.com/news/article-16285627/Trumps-summit-Putin-Xi-Yalta-1945.html",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332685598",
-                "event_code": "193",
-                "cameo_desc": "Fight with small arms and light weapons",
-                "actor1": "IRANIAN",
-                "actor2": "nan",
-                "actor1_country": "IRN",
-                "actor2_country": "nan",
-                "geo_lat": 28.5934,
-                "geo_lon": 52.2295,
-                "geo_name": "Shahed, Fars, Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1332883701",
               "title": "WASHINGTON → nan : Occupy territory (Iran)",
@@ -4865,6 +4898,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1337637725",
+              "title": "MEDIA → IRAN : Assassinate (Tehran, Tehran, Iran)",
+              "title_en": "MEDIA → IRAN : Assassinate (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Assassinate. Actors: MEDIA / IRAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Assassinate. Actors: MEDIA / IRAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "ncr-iran.org",
+              "date": "2026-12-11",
+              "url": "https://www.ncr-iran.org/en/news/iran-resistance/demonizing-mek/who-did-rajavis-brussels-speech-rattle-more-tehran-online-monarchists-or-both/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1337637725",
+                "event_code": "186",
+                "cameo_desc": "Assassinate",
+                "actor1": "MEDIA",
+                "actor2": "IRAN",
+                "actor1_country": "nan",
+                "actor2_country": "IRN",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4872,39 +4938,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1332686021",
-              "title": "ALABAMA → VENEZUELA : Arrest, detain, or charge with legal action (Iran)",
-              "title_en": "ALABAMA → VENEZUELA : Arrest, detain, or charge with legal action (Iran)",
-              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: ALABAMA / VENEZUELA. Location: Iran. Goldstein Scale: -5.0. Mentioned in 6 sources.",
-              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: ALABAMA / VENEZUELA. Location: Iran. Goldstein Scale: -5.0. Mentioned in 6 sources.",
-              "source": "gdelt",
-              "source_label": "hngn.com",
-              "date": "2026-11-11",
-              "url": "https://www.hngn.com/articles/273790/20261111/immigration-arrests-continue-after-trump-calls-crackdown-too-tough.htm",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 6,
-                "sources": 1,
-                "articles": 6,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332686021",
-                "event_code": "173",
-                "cameo_desc": "Arrest, detain, or charge with legal action",
-                "actor1": "ALABAMA",
-                "actor2": "VENEZUELA",
-                "actor1_country": "USA",
-                "actor2_country": "VEN",
-                "geo_lat": 32.0,
-                "geo_lon": 53.0,
-                "geo_name": "Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1333063267",
               "title": "THE US → IRANIAN : Arrest, detain, or charge with legal action (Iran)",
@@ -5206,7 +5239,42 @@
         "military": {
           "label": "军事动态",
           "icon": "⚔️",
-          "items": []
+          "items": [
+            {
+              "id": "gdelt_1337637838",
+              "title": "DARFUR → THE UN : Use unconventional violence, not specified below (Darfur, Gharb Darfur, Sudan)",
+              "title_en": "DARFUR → THE UN : Use unconventional violence, not specified below (Darfur, Gharb Darfur, Sudan)",
+              "summary": "GDELT Event: Use unconventional violence, not specified below. Actors: DARFUR / THE UN. Location: Darfur, Gharb Darfur, Sudan. Goldstein Scale: -9.0. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Use unconventional violence, not specified below. Actors: DARFUR / THE UN. Location: Darfur, Gharb Darfur, Sudan. Goldstein Scale: -9.0. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "jpost.com",
+              "date": "2026-12-11",
+              "url": "https://www.jpost.com/international/article-917891",
+              "primary_conflict": "sudan",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -9.0
+              },
+              "gdelt_meta": {
+                "event_id": "1337637838",
+                "event_code": "180",
+                "cameo_desc": "Use unconventional violence, not specified below",
+                "actor1": "DARFUR",
+                "actor2": "THE UN",
+                "actor1_country": "SDN",
+                "actor2_country": "nan",
+                "geo_lat": 13.5,
+                "geo_lon": 23.5,
+                "geo_name": "Darfur, Gharb Darfur, Sudan"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3",
+              "criticality": "background"
+            }
+          ]
         },
         "diplomacy": {
           "label": "外交谈判",
@@ -5365,40 +5433,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1332685794",
-              "title": "MILITIA → RIYADH : Fight with artillery and tanks (Yemen)",
-              "title_en": "MILITIA → RIYADH : Fight with artillery and tanks (Yemen)",
-              "summary": "GDELT Event: Fight with artillery and tanks. Actors: MILITIA / RIYADH. Location: Yemen. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: MILITIA / RIYADH. Location: Yemen. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "thefrontierpost.com",
-              "date": "2026-11-11",
-              "url": "https://thefrontierpost.com/coalition-says-houthi-drones-and-missiles-launched-toward-saudi-arabia-destroyed/",
-              "primary_conflict": "yemen-houthi",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1332685794",
-                "event_code": "194",
-                "cameo_desc": "Fight with artillery and tanks",
-                "actor1": "MILITIA",
-                "actor2": "RIYADH",
-                "actor1_country": "nan",
-                "actor2_country": "SAU",
-                "geo_lat": 15.5,
-                "geo_lon": 47.5,
-                "geo_name": "Yemen"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3",
-              "criticality": "background"
-            },
             {
               "id": "gdelt_1333296011",
               "title": "YEMEN → RIYADH : Fight with artillery and tanks (Mecca, Makkah, Saudi Arabia)",
@@ -6169,13 +6203,13 @@
     }
   },
   "stats": {
-    "total_items": 174,
+    "total_items": 175,
     "sources": {
-      "gdelt": 174
+      "gdelt": 175
     },
     "date_range": {
-      "from": "2026-11-11",
-      "to": "2026-12-10"
+      "from": "2026-11-12",
+      "to": "2026-12-11"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
