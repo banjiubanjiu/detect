@@ -5,8 +5,18 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:08:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:58:12 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[美伊对峙] IRAN → CONGRESS : Occupy territory (Iran)</title>
+      <link>https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html</link>
+      <description>GDELT Event: Occupy territory. Actors: IRAN / CONGRESS. Location: Iran. Goldstein Scale: -9.5. Mentioned in 4 sources.</description>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>美伊对峙</category>
+      <category>军事动态</category>
+      <source url="https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html">cnbc.com</source>
+    </item>
     <item>
       <title>[俄乌战争] RUSSIA → UKRAINE : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)</title>
       <link>https://www.oann.com/newsroom/trump-putin-agreed-to-2-holiday-ceasefires-with-ukraine/</link>
@@ -496,16 +506,6 @@
       <category>俄乌战争</category>
       <category>军事动态</category>
       <source url="https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/">defenseone.com</source>
-    </item>
-    <item>
-      <title>[巴以冲突] ISRAELI → SYRIAN : Use conventional military force, not specified below (Golan Heights, Syria (general), Syria)</title>
-      <link>https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / SYRIAN. Location: Golan Heights, Syria (general), Syria. Goldstein Scale: -10.0. Mentioned in 6 sources.</description>
-      <guid isPermaLink="true">https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.arabnews.com/middle-east/rights-group-calls-for-probe-into-death-of-syrian-man-with-down-syndrome-at-hands-of-israeli-soldiers-3015144">arabnews.com</source>
     </item>
   </channel>
 </rss>
