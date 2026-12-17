@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T16:57:04+00:00",
-  "latest_updated_at": "2026-12-16T16:57:04.629932+00:00",
-  "total_unique_items": 173,
+  "generated_at": "2026-12-17T12:41:50+00:00",
+  "latest_updated_at": "2026-12-17T12:41:50.240940+00:00",
+  "total_unique_items": 175,
   "by_source": {
-    "gdelt": 173
+    "gdelt": 175
   },
   "top_domains": {
     "jpost.com": {
@@ -109,10 +109,6 @@
   },
   "date_histogram": [
     {
-      "date": "2026-12-03",
-      "count": 5
-    },
-    {
       "date": "2026-12-04",
       "count": 9
     },
@@ -162,17 +158,21 @@
     },
     {
       "date": "2026-12-16",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
       "count": 0
     }
   ],
   "llm_coverage": {
-    "total": 173,
-    "criticality_coverage": 0.1156,
+    "total": 175,
+    "criticality_coverage": 0.1143,
     "title_en_coverage": 1.0,
     "summary_en_coverage": 1.0,
     "clustered": 0,
     "cross_bias_items": 0,
-    "missing_criticality": 153,
+    "missing_criticality": 155,
     "missing_title_en": 0,
     "missing_summary_en": 0
   },
@@ -186,8 +186,8 @@
     {
       "code": "high_missing_criticality",
       "severity": "warn",
-      "message": "BLUF 缺失率 88.4% (>5%)",
-      "missing": 153
+      "message": "BLUF 缺失率 88.6% (>5%)",
+      "missing": 155
     }
   ],
   "status": "degraded"
