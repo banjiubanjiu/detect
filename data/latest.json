@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:41:50+00:00Z",
+  "updated_at": "2026-12-18T12:16:36+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -1618,105 +1618,6 @@
           "icon": "⚔️",
           "items": [
             {
-              "id": "gdelt_1333677573",
-              "title": "LEBANON → TERRORIST : Use conventional military force, not specified below (Beirut, Beyrouth, Lebanon)",
-              "title_en": "LEBANON → TERRORIST : Use conventional military force, not specified below (Beirut, Beyrouth, Lebanon)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: LEBANON / TERRORIST. Location: Beirut, Beyrouth, Lebanon. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: LEBANON / TERRORIST. Location: Beirut, Beyrouth, Lebanon. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "jpost.com",
-              "date": "2026-11-17",
-              "url": "https://www.jpost.com/israel-news/defense-news/article-915245",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1333677573",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "LEBANON",
-                "actor2": "TERRORIST",
-                "actor1_country": "LBN",
-                "actor2_country": "nan",
-                "geo_lat": 33.8719,
-                "geo_lon": 35.5097,
-                "geo_name": "Beirut, Beyrouth, Lebanon"
-              },
-              "admiralty_source": "B",
-              "admiralty_info": 3,
-              "admiralty_code": "B3"
-            },
-            {
-              "id": "gdelt_1333677743",
-              "title": "GUNMEN → JEWISH : Use conventional military force, not specified below (Tiberias, Ha?afon, Israel)",
-              "title_en": "GUNMEN → JEWISH : Use conventional military force, not specified below (Tiberias, Ha?afon, Israel)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: GUNMEN / JEWISH. Location: Tiberias, Ha?afon, Israel. Goldstein Scale: -10.0. Mentioned in 8 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: GUNMEN / JEWISH. Location: Tiberias, Ha?afon, Israel. Goldstein Scale: -10.0. Mentioned in 8 sources.",
-              "source": "gdelt",
-              "source_label": "honestreporting.com",
-              "date": "2026-11-17",
-              "url": "https://honestreporting.com/hasan-piker-compares-zionists-to-nazis-jews-to-the-kkk-the-new-york-times-cant-get-enough/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 8,
-                "sources": 1,
-                "articles": 8,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1333677743",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "GUNMEN",
-                "actor2": "JEWISH",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 32.7922,
-                "geo_lon": 35.5312,
-                "geo_name": "Tiberias, Ha?afon, Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
-              "id": "gdelt_1333677196",
-              "title": "MERCHANT → MILITARY : Use conventional military force, not specified below (Israel)",
-              "title_en": "MERCHANT → MILITARY : Use conventional military force, not specified below (Israel)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: MERCHANT / MILITARY. Location: Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: MERCHANT / MILITARY. Location: Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "source": "gdelt",
-              "source_label": "nypost.com",
-              "date": "2026-11-17",
-              "url": "https://nypost.com/2026/11/17/us-news/bumbling-wannabe-terrorist-and-banana-king-behind-nyc-plot-to-kill-trump-learns-his-fate/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 6,
-                "sources": 1,
-                "articles": 6,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1333677196",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "MERCHANT",
-                "actor2": "MILITARY",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 31.5,
-                "geo_lon": 34.75,
-                "geo_name": "Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1333883791",
               "title": "ISRAELI → HAMAS : Occupy territory (Gaza, Israel (general), Israel)",
               "title_en": "ISRAELI → HAMAS : Occupy territory (Gaza, Israel (general), Israel)",
@@ -2969,6 +2870,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338601042",
+              "title": "ISRAELI → IRAN : Use conventional military force, not specified below (Ireland)",
+              "title_en": "ISRAELI → IRAN : Use conventional military force, not specified below (Ireland)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / IRAN. Location: Ireland. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / IRAN. Location: Ireland. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "irishtimes.com",
+              "date": "2026-12-17",
+              "url": "https://www.irishtimes.com/politics/2026/12/17/stephen-kinsella-economic-adviser-to-tanaiste-simon-harris-steps-away-from-role/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338601042",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "IRAN",
+                "actor1_country": "ISR",
+                "actor2_country": "IRN",
+                "geo_lat": 53.0,
+                "geo_lon": -8.0,
+                "geo_name": "Ireland"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338600596",
+              "title": "BUENOS AIRES → nan : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "title_en": "BUENOS AIRES → nan : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: BUENOS AIRES / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: BUENOS AIRES / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "amnesty.org.au",
+              "date": "2026-12-17",
+              "url": "https://www.amnesty.org.au/stories-of-humanity-that-brought-hope-in-2026/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338600596",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "BUENOS AIRES",
+                "actor2": "nan",
+                "actor1_country": "ARG",
+                "actor2_country": "nan",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3734,6 +3701,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338601022",
+              "title": "IRAN → ISRAELI : Arrest, detain, or charge with legal action (Tehran, Tehran, Iran)",
+              "title_en": "IRAN → ISRAELI : Arrest, detain, or charge with legal action (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: IRAN / ISRAELI. Location: Tehran, Tehran, Iran. Goldstein Scale: -5.0. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: IRAN / ISRAELI. Location: Tehran, Tehran, Iran. Goldstein Scale: -5.0. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "presstv.co.uk",
+              "date": "2026-12-17",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/17/783436/rs-irans-judiciary-identifies-185-us-israeli-nationals-as-suspects-over-12-day-40-day-wars",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338601022",
+                "event_code": "173",
+                "cameo_desc": "Arrest, detain, or charge with legal action",
+                "actor1": "IRAN",
+                "actor2": "ISRAELI",
+                "actor1_country": "IRN",
+                "actor2_country": "ISR",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3938,6 +3938,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338600930",
+              "title": "GOVERNMENT → ISRAEL : Demonstrate or rally (Beersheba, HaDarom, Israel)",
+              "title_en": "GOVERNMENT → ISRAEL : Demonstrate or rally (Beersheba, HaDarom, Israel)",
+              "summary": "GDELT Event: Demonstrate or rally. Actors: GOVERNMENT / ISRAEL. Location: Beersheba, HaDarom, Israel. Goldstein Scale: -6.5. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Demonstrate or rally. Actors: GOVERNMENT / ISRAEL. Location: Beersheba, HaDarom, Israel. Goldstein Scale: -6.5. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "jpost.com",
+              "date": "2026-12-17",
+              "url": "https://www.jpost.com/israel-news/article-918612",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -6.5
+              },
+              "gdelt_meta": {
+                "event_id": "1338600930",
+                "event_code": "141",
+                "cameo_desc": "Demonstrate or rally",
+                "actor1": "GOVERNMENT",
+                "actor2": "ISRAEL",
+                "actor1_country": "nan",
+                "actor2_country": "ISR",
+                "geo_lat": 31.2516,
+                "geo_lon": 34.7863,
+                "geo_name": "Beersheba, HaDarom, Israel"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -4634,6 +4667,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338600990",
+              "title": "IRAN → OIL TANKER : Use unconventional violence, not specified below (Yanbu, Al Madinah, Saudi Arabia)",
+              "title_en": "IRAN → OIL TANKER : Use unconventional violence, not specified below (Yanbu, Al Madinah, Saudi Arabia)",
+              "summary": "GDELT Event: Use unconventional violence, not specified below. Actors: IRAN / OIL TANKER. Location: Yanbu, Al Madinah, Saudi Arabia. Goldstein Scale: -9.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use unconventional violence, not specified below. Actors: IRAN / OIL TANKER. Location: Yanbu, Al Madinah, Saudi Arabia. Goldstein Scale: -9.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "ynetnews.com",
+              "date": "2026-12-17",
+              "url": "https://www.ynetnews.com/article/bytct911b7g",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -9.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338600990",
+                "event_code": "180",
+                "cameo_desc": "Use unconventional violence, not specified below",
+                "actor1": "IRAN",
+                "actor2": "OIL TANKER",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 24.0891,
+                "geo_lon": 38.0637,
+                "geo_name": "Yanbu, Al Madinah, Saudi Arabia"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -4877,7 +4943,74 @@
         "opinion": {
           "label": "舆论热点",
           "icon": "💬",
-          "items": []
+          "items": [
+            {
+              "id": "gdelt_1338600989",
+              "title": "IRAN → nan : Demonstrate or rally (Minab, Sistan va Baluchestan, Iran)",
+              "title_en": "IRAN → nan : Demonstrate or rally (Minab, Sistan va Baluchestan, Iran)",
+              "summary": "GDELT Event: Demonstrate or rally. Actors: IRAN / nan. Location: Minab, Sistan va Baluchestan, Iran. Goldstein Scale: -6.5. Mentioned in 5 sources.",
+              "summary_en": "GDELT Event: Demonstrate or rally. Actors: IRAN / nan. Location: Minab, Sistan va Baluchestan, Iran. Goldstein Scale: -6.5. Mentioned in 5 sources.",
+              "source": "gdelt",
+              "source_label": "presstv.co.uk",
+              "date": "2026-12-17",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/17/783445/iran-in-no-hurry-to-resume-talks-with-us-awaits-acceptance-of-nations-demands-araghchi",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 5,
+                "sources": 1,
+                "articles": 5,
+                "goldstein": -6.5
+              },
+              "gdelt_meta": {
+                "event_id": "1338600989",
+                "event_code": "141",
+                "cameo_desc": "Demonstrate or rally",
+                "actor1": "IRAN",
+                "actor2": "nan",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 25.7893,
+                "geo_lon": 61.1025,
+                "geo_name": "Minab, Sistan va Baluchestan, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338601649",
+              "title": "A US → MILITARY : Engage in popular protest, not specified below (Minab, Sistan va Baluchestan, Iran)",
+              "title_en": "A US → MILITARY : Engage in popular protest, not specified below (Minab, Sistan va Baluchestan, Iran)",
+              "summary": "GDELT Event: Engage in popular protest, not specified below. Actors: A US / MILITARY. Location: Minab, Sistan va Baluchestan, Iran. Goldstein Scale: -6.5. Mentioned in 5 sources.",
+              "summary_en": "GDELT Event: Engage in popular protest, not specified below. Actors: A US / MILITARY. Location: Minab, Sistan va Baluchestan, Iran. Goldstein Scale: -6.5. Mentioned in 5 sources.",
+              "source": "gdelt",
+              "source_label": "presstv.co.uk",
+              "date": "2026-12-17",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/17/783443/rs-fm-spox-calls-on-us-military-personnel-to-object-resign-over-war-on-iran",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 5,
+                "sources": 1,
+                "articles": 5,
+                "goldstein": -6.5
+              },
+              "gdelt_meta": {
+                "event_id": "1338601649",
+                "event_code": "140",
+                "cameo_desc": "Engage in popular protest, not specified below",
+                "actor1": "A US",
+                "actor2": "MILITARY",
+                "actor1_country": "USA",
+                "actor2_country": "nan",
+                "geo_lat": 25.7893,
+                "geo_lon": 61.1025,
+                "geo_name": "Minab, Sistan va Baluchestan, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            }
+          ]
         },
         "video": {
           "label": "视频报道",
@@ -5408,6 +5541,40 @@
               "admiralty_info": 3,
               "admiralty_code": "C3",
               "criticality": "background"
+            },
+            {
+              "id": "gdelt_1338601201",
+              "title": "ISLAMIC → YEMEN : Use conventional military force, not specified below (Shabwa, La?ij, Yemen)",
+              "title_en": "ISLAMIC → YEMEN : Use conventional military force, not specified below (Shabwa, La?ij, Yemen)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISLAMIC / YEMEN. Location: Shabwa, La?ij, Yemen. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISLAMIC / YEMEN. Location: Shabwa, La?ij, Yemen. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "khabaragency.net",
+              "date": "2026-12-17",
+              "url": "https://www.khabaragency.net/news257326.html",
+              "primary_conflict": "yemen-houthi",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338601201",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISLAMIC",
+                "actor2": "YEMEN",
+                "actor1_country": "nan",
+                "actor2_country": "YEM",
+                "geo_lat": 13.5167,
+                "geo_lon": 44.4333,
+                "geo_name": "Shabwa, La?ij, Yemen"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
             }
           ]
         },
@@ -5804,13 +5971,13 @@
     }
   },
   "stats": {
-    "total_items": 163,
+    "total_items": 168,
     "sources": {
-      "gdelt": 163
+      "gdelt": 168
     },
     "date_range": {
-      "from": "2026-11-17",
-      "to": "2026-12-16"
+      "from": "2026-11-18",
+      "to": "2026-12-17"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
