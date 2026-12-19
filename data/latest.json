@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:16:36+00:00Z",
+  "updated_at": "2026-12-19T11:45:29+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -942,6 +942,105 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775523",
+              "title": "UKRAINIAN → KYIV : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "title_en": "UKRAINIAN → KYIV : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINIAN / KYIV. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINIAN / KYIV. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "georgiatoday.ge",
+              "date": "2026-12-18",
+              "url": "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338775523",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "UKRAINIAN",
+                "actor2": "KYIV",
+                "actor1_country": "UKR",
+                "actor2_country": "UKR",
+                "geo_lat": 50.4333,
+                "geo_lon": 30.5167,
+                "geo_name": "Kyiv, Kyyiv, Misto, Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775524",
+              "title": "UKRAINIAN → nan : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "title_en": "UKRAINIAN → nan : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINIAN / nan. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 7 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINIAN / nan. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 7 sources.",
+              "source": "gdelt",
+              "source_label": "naturalnews.com",
+              "date": "2026-12-18",
+              "url": "https://www.naturalnews.com/2026-12-18-russian-forces-claim-another-ukrainian-defensive-position-as-battlefield-narratives-collide.html",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 7,
+                "sources": 1,
+                "articles": 7,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338775524",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "UKRAINIAN",
+                "actor2": "nan",
+                "actor1_country": "UKR",
+                "actor2_country": "nan",
+                "geo_lat": 50.4333,
+                "geo_lon": 30.5167,
+                "geo_name": "Kyiv, Kyyiv, Misto, Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775278",
+              "title": "KAZAKHSTAN → nan : Impose blockade, restrict movement (Russia)",
+              "title_en": "KAZAKHSTAN → nan : Impose blockade, restrict movement (Russia)",
+              "summary": "GDELT Event: Impose blockade, restrict movement. Actors: KAZAKHSTAN / nan. Location: Russia. Goldstein Scale: -9.5. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Impose blockade, restrict movement. Actors: KAZAKHSTAN / nan. Location: Russia. Goldstein Scale: -9.5. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "firstcomicsnews.com",
+              "date": "2026-12-18",
+              "url": "https://www.firstcomicsnews.com/vault-and-new-york-times-bestselling-author-jeremy-robinson-announce-new-comic-series-grotesque/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -9.5
+              },
+              "gdelt_meta": {
+                "event_id": "1338775278",
+                "event_code": "191",
+                "cameo_desc": "Impose blockade, restrict movement",
+                "actor1": "KAZAKHSTAN",
+                "actor2": "nan",
+                "actor1_country": "KAZ",
+                "actor2_country": "nan",
+                "geo_lat": 60.0,
+                "geo_lon": 100.0,
+                "geo_name": "Russia"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -1617,39 +1716,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1333883791",
-              "title": "ISRAELI → HAMAS : Occupy territory (Gaza, Israel (general), Israel)",
-              "title_en": "ISRAELI → HAMAS : Occupy territory (Gaza, Israel (general), Israel)",
-              "summary": "GDELT Event: Occupy territory. Actors: ISRAELI / HAMAS. Location: Gaza, Israel (general), Israel. Goldstein Scale: -9.5. Mentioned in 12 sources.",
-              "summary_en": "GDELT Event: Occupy territory. Actors: ISRAELI / HAMAS. Location: Gaza, Israel (general), Israel. Goldstein Scale: -9.5. Mentioned in 12 sources.",
-              "source": "gdelt",
-              "source_label": "theguardian.com",
-              "date": "2026-11-18",
-              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 12,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -9.5
-              },
-              "gdelt_meta": {
-                "event_id": "1333883791",
-                "event_code": "192",
-                "cameo_desc": "Occupy territory",
-                "actor1": "ISRAELI",
-                "actor2": "HAMAS",
-                "actor1_country": "ISR",
-                "actor2_country": "PSE",
-                "geo_lat": 31.4167,
-                "geo_lon": 34.3333,
-                "geo_name": "Gaza, Israel (general), Israel"
-              },
-              "admiralty_source": "B",
-              "admiralty_info": 3,
-              "admiralty_code": "B3"
-            },
             {
               "id": "gdelt_1334093590",
               "title": "IAEA → IRAN : Use conventional military force, not specified below (Israel)",
@@ -2936,6 +3002,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775236",
+              "title": "ISRAELI → IRANIAN : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "title_en": "ISRAELI → IRANIAN : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / IRANIAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / IRANIAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "naturalnews.com",
+              "date": "2026-12-18",
+              "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338775236",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "IRANIAN",
+                "actor1_country": "ISR",
+                "actor2_country": "IRN",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775615",
+              "title": "UNITED STATES → IRAN : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "title_en": "UNITED STATES → IRAN : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: UNITED STATES / IRAN. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: UNITED STATES / IRAN. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "heraldglobe.com",
+              "date": "2026-12-18",
+              "url": "http://www.heraldglobe.com/news/279512395/us-president-donald-trump-calls-for-defence-bill-to-finish-the-job-with-iran",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338775615",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "UNITED STATES",
+                "actor2": "IRAN",
+                "actor1_country": "USA",
+                "actor2_country": "IRN",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3734,6 +3866,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1338775240",
+              "title": "ISRAELI → SAINT : Destroy property (Gaza City, Israel (general), Israel)",
+              "title_en": "ISRAELI → SAINT : Destroy property (Gaza City, Israel (general), Israel)",
+              "summary": "GDELT Event: Destroy property. Actors: ISRAELI / SAINT. Location: Gaza City, Israel (general), Israel. Goldstein Scale: -9.2. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Destroy property. Actors: ISRAELI / SAINT. Location: Gaza City, Israel (general), Israel. Goldstein Scale: -9.2. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "arabnews.com",
+              "date": "2026-12-18",
+              "url": "https://www.arabnews.com/middle-east/how-gazas-ancient-christian-community-is-struggling-to-survive-years-of-war-and-displacement-3016953",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -9.2
+              },
+              "gdelt_meta": {
+                "event_id": "1338775240",
+                "event_code": "1712",
+                "cameo_desc": "Destroy property",
+                "actor1": "ISRAELI",
+                "actor2": "SAINT",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza City, Israel (general), Israel"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -3971,6 +4136,39 @@
               "admiralty_source": "B",
               "admiralty_info": 3,
               "admiralty_code": "B3"
+            },
+            {
+              "id": "gdelt_1338774994",
+              "title": "RESIDENTS → nan : Demonstrate or rally (Lebanon)",
+              "title_en": "RESIDENTS → nan : Demonstrate or rally (Lebanon)",
+              "summary": "GDELT Event: Demonstrate or rally. Actors: RESIDENTS / nan. Location: Lebanon. Goldstein Scale: -6.5. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Demonstrate or rally. Actors: RESIDENTS / nan. Location: Lebanon. Goldstein Scale: -6.5. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "sanpedrosun.com",
+              "date": "2026-12-18",
+              "url": "https://www.sanpedrosun.com/police-news/2026/12/18/san-pedro-records-five-homicides-in-2026/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -6.5
+              },
+              "gdelt_meta": {
+                "event_id": "1338774994",
+                "event_code": "141",
+                "cameo_desc": "Demonstrate or rally",
+                "actor1": "RESIDENTS",
+                "actor2": "nan",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 33.833333,
+                "geo_lon": 35.833333,
+                "geo_name": "Lebanon"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -5913,7 +6111,42 @@
         "military": {
           "label": "军事动态",
           "icon": "⚔️",
-          "items": []
+          "items": [
+            {
+              "id": "gdelt_1338774925",
+              "title": "CHINA → TAIWAN : Use conventional military force, not specified below (Beijing, Beijing, China)",
+              "title_en": "CHINA → TAIWAN : Use conventional military force, not specified below (Beijing, Beijing, China)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: CHINA / TAIWAN. Location: Beijing, Beijing, China. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: CHINA / TAIWAN. Location: Beijing, Beijing, China. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "aljazeera.com",
+              "date": "2026-12-18",
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy",
+              "primary_conflict": "taiwan-strait",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1338774925",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "CHINA",
+                "actor2": "TAIWAN",
+                "actor1_country": "CHN",
+                "actor2_country": "TWN",
+                "geo_lat": 39.9289,
+                "geo_lon": 116.388,
+                "geo_name": "Beijing, Beijing, China"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3",
+              "criticality": "background"
+            }
+          ]
         },
         "diplomacy": {
           "label": "外交谈判",
@@ -5971,13 +6204,13 @@
     }
   },
   "stats": {
-    "total_items": 168,
+    "total_items": 175,
     "sources": {
-      "gdelt": 168
+      "gdelt": 175
     },
     "date_range": {
-      "from": "2026-11-18",
-      "to": "2026-12-17"
+      "from": "2026-11-19",
+      "to": "2026-12-18"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
