@@ -5,8 +5,28 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:23:58 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[巴以冲突] nan → REUTERS : Arrest, detain, or charge with legal action (Beirut, Beyrouth, Lebanon)</title>
+      <link>https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986</link>
+      <description>GDELT Event: Arrest, detain, or charge with legal action. Actors: nan / REUTERS. Location: Beirut, Beyrouth, Lebanon. Goldstein Scale: -5.0. Mentioned in 8 sources.</description>
+      <guid isPermaLink="true">https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>巴以冲突</category>
+      <category>外交谈判</category>
+      <source url="https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986">cbc.ca</source>
+    </item>
+    <item>
+      <title>[美伊对峙] IRAN → THE US : Fight with artillery and tanks (Iran)</title>
+      <link>https://en.apa.az/asia/iran-announces-it-has-shot-down-another-us-drone-over-strait-of-hormuz-543586</link>
+      <description>GDELT Event: Fight with artillery and tanks. Actors: IRAN / THE US. Location: Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.</description>
+      <guid isPermaLink="true">https://en.apa.az/asia/iran-announces-it-has-shot-down-another-us-drone-over-strait-of-hormuz-543586</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>美伊对峙</category>
+      <category>军事动态</category>
+      <source url="https://en.apa.az/asia/iran-announces-it-has-shot-down-another-us-drone-over-strait-of-hormuz-543586">en.apa.az</source>
+    </item>
     <item>
       <title>[美伊对峙] IRAN → REGIME : Assassinate (Tehran, Tehran, Iran)</title>
       <link>https://www.ncr-iran.org/en/fake-opposition/frankfurt-attack-when-the-shahs-supporters-serve-the-mullahs-interests/</link>
@@ -486,26 +506,6 @@
       <category>巴以冲突</category>
       <category>军事动态</category>
       <source url="https://www.commondreams.org/tag/gadi-eisenkot">commondreams.org</source>
-    </item>
-    <item>
-      <title>[巴以冲突] PRODUCER → nan : Assassinate (Gaza, Israel (general), Israel)</title>
-      <link>https://www.rawstory.com/bari-weiss-2678700749/</link>
-      <description>GDELT Event: Assassinate. Actors: PRODUCER / nan. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.</description>
-      <guid isPermaLink="true">https://www.rawstory.com/bari-weiss-2678700749/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>巴以冲突</category>
-      <category>军事动态</category>
-      <source url="https://www.rawstory.com/bari-weiss-2678700749/">rawstory.com</source>
-    </item>
-    <item>
-      <title>[美伊对峙] MEDIA → IRAN : Assassinate (Tehran, Tehran, Iran)</title>
-      <link>https://www.ncr-iran.org/en/news/iran-resistance/demonizing-mek/who-did-rajavis-brussels-speech-rattle-more-tehran-online-monarchists-or-both/</link>
-      <description>GDELT Event: Assassinate. Actors: MEDIA / IRAN. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 3 sources.</description>
-      <guid isPermaLink="true">https://www.ncr-iran.org/en/news/iran-resistance/demonizing-mek/who-did-rajavis-brussels-speech-rattle-more-tehran-online-monarchists-or-both/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>美伊对峙</category>
-      <category>军事动态</category>
-      <source url="https://www.ncr-iran.org/en/news/iran-resistance/demonizing-mek/who-did-rajavis-brussels-speech-rattle-more-tehran-online-monarchists-or-both/">ncr-iran.org</source>
     </item>
   </channel>
 </rss>
