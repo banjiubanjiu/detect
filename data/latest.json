@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:44:02+00:00Z",
+  "updated_at": "2026-12-27T12:56:18+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1335234609",
-              "title": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Kremlin, Moskva, Russia)",
-              "title_en": "RUSSIA → UKRAINE : Use conventional military force, not specified below (Kremlin, Moskva, Russia)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Kremlin, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / UKRAINE. Location: Kremlin, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "politico.eu",
-              "date": "2026-11-26",
-              "url": "https://www.politico.eu/article/donald-trump-diverges-from-nato-statement-emphasizing-ukraine-mustnt-expand-war/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335234609",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "RUSSIA",
-                "actor2": "UKRAINE",
-                "actor1_country": "RUS",
-                "actor2_country": "UKR",
-                "geo_lat": 55.7522,
-                "geo_lon": 37.6156,
-                "geo_name": "Kremlin, Moskva, Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335390737",
               "title": "FRENCH → nan : Use conventional military force, not specified below (Ukraine)",
@@ -942,6 +909,138 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795881",
+              "title": "RUSSIAN → CIVILIAN : Physically assault, not specified below (Russia)",
+              "title_en": "RUSSIAN → CIVILIAN : Physically assault, not specified below (Russia)",
+              "summary": "GDELT Event: Physically assault, not specified below. Actors: RUSSIAN / CIVILIAN. Location: Russia. Goldstein Scale: -9.5. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Physically assault, not specified below. Actors: RUSSIAN / CIVILIAN. Location: Russia. Goldstein Scale: -9.5. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "brisbanetimes.com.au",
+              "date": "2026-12-26",
+              "url": "https://www.brisbanetimes.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -9.5
+              },
+              "gdelt_meta": {
+                "event_id": "1339795881",
+                "event_code": "182",
+                "cameo_desc": "Physically assault, not specified below",
+                "actor1": "RUSSIAN",
+                "actor2": "CIVILIAN",
+                "actor1_country": "RUS",
+                "actor2_country": "nan",
+                "geo_lat": 60.0,
+                "geo_lon": 100.0,
+                "geo_name": "Russia"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795631",
+              "title": "FINLAND → RUSSIAN : Fight with small arms and light weapons (Malbork, Pomorskie, Poland)",
+              "title_en": "FINLAND → RUSSIAN : Fight with small arms and light weapons (Malbork, Pomorskie, Poland)",
+              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: FINLAND / RUSSIAN. Location: Malbork, Pomorskie, Poland. Goldstein Scale: -10.0. Mentioned in 7 sources.",
+              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: FINLAND / RUSSIAN. Location: Malbork, Pomorskie, Poland. Goldstein Scale: -10.0. Mentioned in 7 sources.",
+              "source": "gdelt",
+              "source_label": "odnako.org",
+              "date": "2026-12-26",
+              "url": "https://www.odnako.org/finland-the-russian-missile-shot-down-and-the-risk-of-escalation-no-scenario-can-be-ruled-out/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 7,
+                "sources": 1,
+                "articles": 7,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795631",
+                "event_code": "193",
+                "cameo_desc": "Fight with small arms and light weapons",
+                "actor1": "FINLAND",
+                "actor2": "RUSSIAN",
+                "actor1_country": "FIN",
+                "actor2_country": "RUS",
+                "geo_lat": 54.036,
+                "geo_lon": 19.0345,
+                "geo_name": "Malbork, Pomorskie, Poland"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795629",
+              "title": "FINNISH → RUSSIAN : Use conventional military force, not specified below (Haapajarvi, Uusimaa Region, Finland)",
+              "title_en": "FINNISH → RUSSIAN : Use conventional military force, not specified below (Haapajarvi, Uusimaa Region, Finland)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: FINNISH / RUSSIAN. Location: Haapajarvi, Uusimaa Region, Finland. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: FINNISH / RUSSIAN. Location: Haapajarvi, Uusimaa Region, Finland. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "nzherald.co.nz",
+              "date": "2026-12-26",
+              "url": "https://www.nzherald.co.nz/world/russian-drone-crashes-in-poland-after-a-missile-was-downed-in-finland/NMY2JXGJ4VELLAXOY4FWRS3QTE/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795629",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "FINNISH",
+                "actor2": "RUSSIAN",
+                "actor1_country": "FIN",
+                "actor2_country": "RUS",
+                "geo_lat": 60.2667,
+                "geo_lon": 24.45,
+                "geo_name": "Haapajarvi, Uusimaa Region, Finland"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795930",
+              "title": "UKRAINE → MOSCOW : Use conventional military force, not specified below (Odesa, Odes'ka Oblast, Ukraine)",
+              "title_en": "UKRAINE → MOSCOW : Use conventional military force, not specified below (Odesa, Odes'ka Oblast, Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINE / MOSCOW. Location: Odesa, Odes'ka Oblast, Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: UKRAINE / MOSCOW. Location: Odesa, Odes'ka Oblast, Ukraine. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "yahoo.com",
+              "date": "2026-12-26",
+              "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795930",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "UKRAINE",
+                "actor2": "MOSCOW",
+                "actor1_country": "UKR",
+                "actor2_country": "RUS",
+                "geo_lat": 46.4639,
+                "geo_lon": 30.7386,
+                "geo_name": "Odesa, Odes'ka Oblast, Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -949,39 +1048,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1335234607",
-              "title": "RUSSIAN → HIT MAN : Expel or deport individuals (Odessa, New York, United States)",
-              "title_en": "RUSSIAN → HIT MAN : Expel or deport individuals (Odessa, New York, United States)",
-              "summary": "GDELT Event: Expel or deport individuals. Actors: RUSSIAN / HIT MAN. Location: Odessa, New York, United States. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Expel or deport individuals. Actors: RUSSIAN / HIT MAN. Location: Odessa, New York, United States. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "webwire.com",
-              "date": "2026-11-26",
-              "url": "https://www.webwire.com/ViewPressRel.asp?aId=364765",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335234607",
-                "event_code": "174",
-                "cameo_desc": "Expel or deport individuals",
-                "actor1": "RUSSIAN",
-                "actor2": "HIT MAN",
-                "actor1_country": "RUS",
-                "actor2_country": "nan",
-                "geo_lat": 42.3367,
-                "geo_lon": -76.7886,
-                "geo_name": "Odessa, New York, United States"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335391083",
               "title": "US GOVERNMENT → AMERICAN : Impose administrative sanctions, not specified below (Russia)",
@@ -2375,6 +2441,138 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795771",
+              "title": "COMMANDER → ISRAEL : Attempt to assassinate (Israel)",
+              "title_en": "COMMANDER → ISRAEL : Attempt to assassinate (Israel)",
+              "summary": "GDELT Event: Attempt to assassinate. Actors: COMMANDER / ISRAEL. Location: Israel. Goldstein Scale: -8.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Attempt to assassinate. Actors: COMMANDER / ISRAEL. Location: Israel. Goldstein Scale: -8.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "therightscoop.com",
+              "date": "2026-12-26",
+              "url": "https://therightscoop.com/breaking-idf-attempts-major-hezbollah-assassination/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -8.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795771",
+                "event_code": "185",
+                "cameo_desc": "Attempt to assassinate",
+                "actor1": "COMMANDER",
+                "actor2": "ISRAEL",
+                "actor1_country": "nan",
+                "actor2_country": "ISR",
+                "geo_lat": 31.5,
+                "geo_lon": 34.75,
+                "geo_name": "Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795724",
+              "title": "ISRAELI → ISRAEL : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "title_en": "ISRAELI → ISRAEL : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / ISRAEL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / ISRAEL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "cbsnews.com",
+              "date": "2026-12-26",
+              "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795724",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "ISRAEL",
+                "actor1_country": "ISR",
+                "actor2_country": "ISR",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795698",
+              "title": "ISRAEL → SCHOOL : Fight with small arms and light weapons (Gaza, Israel (general), Israel)",
+              "title_en": "ISRAEL → SCHOOL : Fight with small arms and light weapons (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: ISRAEL / SCHOOL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: ISRAEL / SCHOOL. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "middleeasteye.net",
+              "date": "2026-12-26",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795698",
+                "event_code": "193",
+                "cameo_desc": "Fight with small arms and light weapons",
+                "actor1": "ISRAEL",
+                "actor2": "SCHOOL",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
+            },
+            {
+              "id": "gdelt_1339795713",
+              "title": "ISRAEL → PALESTINIAN : Use conventional military force, not specified below (West Bank)",
+              "title_en": "ISRAEL → PALESTINIAN : Use conventional military force, not specified below (West Bank)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAEL / PALESTINIAN. Location: West Bank. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAEL / PALESTINIAN. Location: West Bank. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "middleeasteye.net",
+              "date": "2026-12-26",
+              "url": "https://www.middleeasteye.net/news/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took-office",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795713",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAEL",
+                "actor2": "PALESTINIAN",
+                "actor1_country": "ISR",
+                "actor2_country": "PSE",
+                "geo_lat": 31.666667,
+                "geo_lon": 35.25,
+                "geo_name": "West Bank"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -3107,6 +3305,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795697",
+              "title": "TEL AVIV → nan : Use tactics of violent repression (Tel Aviv, Tel Aviv, Israel)",
+              "title_en": "TEL AVIV → nan : Use tactics of violent repression (Tel Aviv, Tel Aviv, Israel)",
+              "summary": "GDELT Event: Use tactics of violent repression. Actors: TEL AVIV / nan. Location: Tel Aviv, Tel Aviv, Israel. Goldstein Scale: -9.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use tactics of violent repression. Actors: TEL AVIV / nan. Location: Tel Aviv, Tel Aviv, Israel. Goldstein Scale: -9.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "middleeasteye.net",
+              "date": "2026-12-26",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -9.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795697",
+                "event_code": "175",
+                "cameo_desc": "Use tactics of violent repression",
+                "actor1": "TEL AVIV",
+                "actor2": "nan",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 32.0667,
+                "geo_lon": 34.7667,
+                "geo_name": "Tel Aviv, Tel Aviv, Israel"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
+            },
+            {
+              "id": "gdelt_1339795839",
+              "title": "RIOTER → POLICE : Arrest, detain, or charge with legal action (Tel Aviv, Tel Aviv, Israel)",
+              "title_en": "RIOTER → POLICE : Arrest, detain, or charge with legal action (Tel Aviv, Tel Aviv, Israel)",
+              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: RIOTER / POLICE. Location: Tel Aviv, Tel Aviv, Israel. Goldstein Scale: -5.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: RIOTER / POLICE. Location: Tel Aviv, Tel Aviv, Israel. Goldstein Scale: -5.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "abc11.com",
+              "date": "2026-12-26",
+              "url": "https://abc11.com/story/israels-latest-anti-government-protest-turns-violent-new-leader-warns-incitement/20198126/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339795839",
+                "event_code": "173",
+                "cameo_desc": "Arrest, detain, or charge with legal action",
+                "actor1": "RIOTER",
+                "actor2": "POLICE",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": 32.0667,
+                "geo_lon": 34.7667,
+                "geo_name": "Tel Aviv, Tel Aviv, Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3443,6 +3707,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339795843",
+              "title": "PROTESTER → ISRAELI : Protest violently, riot (Israel)",
+              "title_en": "PROTESTER → ISRAELI : Protest violently, riot (Israel)",
+              "summary": "GDELT Event: Protest violently, riot. Actors: PROTESTER / ISRAELI. Location: Israel. Goldstein Scale: -7.5. Mentioned in 12 sources.",
+              "summary_en": "GDELT Event: Protest violently, riot. Actors: PROTESTER / ISRAELI. Location: Israel. Goldstein Scale: -7.5. Mentioned in 12 sources.",
+              "source": "gdelt",
+              "source_label": "cedarnews.net",
+              "date": "2026-12-26",
+              "url": "https://cedarnews.net/newstasks/1349014/pro-netanyahu-protesters-clash-israeli-police-leaving/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 12,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -7.5
+              },
+              "gdelt_meta": {
+                "event_id": "1339795843",
+                "event_code": "145",
+                "cameo_desc": "Protest violently, riot",
+                "actor1": "PROTESTER",
+                "actor2": "ISRAELI",
+                "actor1_country": "nan",
+                "actor2_country": "ISR",
+                "geo_lat": 31.5,
+                "geo_lon": 34.75,
+                "geo_name": "Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -3480,39 +3777,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1335234501",
-              "title": "IRANIAN → KUWAITI : Physically assault, not specified below (Tehran, Tehran, Iran)",
-              "title_en": "IRANIAN → KUWAITI : Physically assault, not specified below (Tehran, Tehran, Iran)",
-              "summary": "GDELT Event: Physically assault, not specified below. Actors: IRANIAN / KUWAITI. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Physically assault, not specified below. Actors: IRANIAN / KUWAITI. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "middle-east-online.com",
-              "date": "2026-11-26",
-              "url": "https://www.middle-east-online.com/en/two-italians-killed-houthi-attack-kuwait",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -9.5
-              },
-              "gdelt_meta": {
-                "event_id": "1335234501",
-                "event_code": "182",
-                "cameo_desc": "Physically assault, not specified below",
-                "actor1": "IRANIAN",
-                "actor2": "KUWAITI",
-                "actor1_country": "IRN",
-                "actor2_country": "KWT",
-                "geo_lat": 35.75,
-                "geo_lon": 51.5148,
-                "geo_name": "Tehran, Tehran, Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335390833",
               "title": "IRAN → THE US : Impose blockade, restrict movement (Tehran, Tehran, Iran)",
@@ -5413,13 +5677,13 @@
     }
   },
   "stats": {
-    "total_items": 151,
+    "total_items": 159,
     "sources": {
-      "gdelt": 151
+      "gdelt": 159
     },
     "date_range": {
-      "from": "2026-11-26",
-      "to": "2026-12-25"
+      "from": "2026-11-27",
+      "to": "2026-12-26"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
