@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:56:18+00:00Z",
+  "updated_at": "2026-12-28T15:55:26+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,72 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1335390737",
-              "title": "FRENCH → nan : Use conventional military force, not specified below (Ukraine)",
-              "title_en": "FRENCH → nan : Use conventional military force, not specified below (Ukraine)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: FRENCH / nan. Location: Ukraine. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: FRENCH / nan. Location: Ukraine. Goldstein Scale: -10.0. Mentioned in 6 sources.",
-              "source": "gdelt",
-              "source_label": "arabnews.com",
-              "date": "2026-11-27",
-              "url": "https://www.arabnews.com/world/french-far-right-leader-le-pen-clashes-with-macron-over-eu-budget-3014325",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 6,
-                "sources": 1,
-                "articles": 6,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335390737",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "FRENCH",
-                "actor2": "nan",
-                "actor1_country": "FRA",
-                "actor2_country": "nan",
-                "geo_lat": 49.0,
-                "geo_lon": 32.0,
-                "geo_name": "Ukraine"
-              },
-              "admiralty_source": "B",
-              "admiralty_info": 3,
-              "admiralty_code": "B3"
-            },
-            {
-              "id": "gdelt_1335390934",
-              "title": "RUSSIA → RUSSIA : Fight with small arms and light weapons (Moscow, Moskva, Russia)",
-              "title_en": "RUSSIA → RUSSIA : Fight with small arms and light weapons (Moscow, Moskva, Russia)",
-              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: RUSSIA / RUSSIA. Location: Moscow, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: RUSSIA / RUSSIA. Location: Moscow, Moskva, Russia. Goldstein Scale: -10.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "kenyastar.com",
-              "date": "2026-11-27",
-              "url": "http://www.kenyastar.com/news/279468839/ukraine-offers-black-sea-cease-fire-awaits-kremlin-response",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335390934",
-                "event_code": "193",
-                "cameo_desc": "Fight with small arms and light weapons",
-                "actor1": "RUSSIA",
-                "actor2": "RUSSIA",
-                "actor1_country": "RUS",
-                "actor2_country": "RUS",
-                "geo_lat": 55.7522,
-                "geo_lon": 37.6156,
-                "geo_name": "Moscow, Moskva, Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335768029",
               "title": "UNITED STATES → RUSSIA : Fight with small arms and light weapons (Russia)",
@@ -1048,39 +982,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1335391083",
-              "title": "US GOVERNMENT → AMERICAN : Impose administrative sanctions, not specified below (Russia)",
-              "title_en": "US GOVERNMENT → AMERICAN : Impose administrative sanctions, not specified below (Russia)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: US GOVERNMENT / AMERICAN. Location: Russia. Goldstein Scale: -5.0. Mentioned in 7 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: US GOVERNMENT / AMERICAN. Location: Russia. Goldstein Scale: -5.0. Mentioned in 7 sources.",
-              "source": "gdelt",
-              "source_label": "933thedrive.com",
-              "date": "2026-11-27",
-              "url": "https://www.933thedrive.com/2026/11/27/us-government-bars-bandwidth-provider-retn-from-american-networks/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 7,
-                "sources": 1,
-                "articles": 7,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335391083",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "US GOVERNMENT",
-                "actor2": "AMERICAN",
-                "actor1_country": "USA",
-                "actor2_country": "USA",
-                "geo_lat": 60.0,
-                "geo_lon": 100.0,
-                "geo_name": "Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335603043",
               "title": "RUSSIA → SWITZERLAND : Impose administrative sanctions, not specified below (Switzerland)",
@@ -3778,39 +3679,6 @@
           "icon": "⚔️",
           "items": [
             {
-              "id": "gdelt_1335390833",
-              "title": "IRAN → THE US : Impose blockade, restrict movement (Tehran, Tehran, Iran)",
-              "title_en": "IRAN → THE US : Impose blockade, restrict movement (Tehran, Tehran, Iran)",
-              "summary": "GDELT Event: Impose blockade, restrict movement. Actors: IRAN / THE US. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Impose blockade, restrict movement. Actors: IRAN / THE US. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "news.webindia123.com",
-              "date": "2026-11-27",
-              "url": "https://news.webindia123.com/news/Articles/World/20261128/4525488.html",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -9.5
-              },
-              "gdelt_meta": {
-                "event_id": "1335390833",
-                "event_code": "191",
-                "cameo_desc": "Impose blockade, restrict movement",
-                "actor1": "IRAN",
-                "actor2": "THE US",
-                "actor1_country": "IRN",
-                "actor2_country": "USA",
-                "geo_lat": 35.75,
-                "geo_lon": 51.5148,
-                "geo_name": "Tehran, Tehran, Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
-            {
               "id": "gdelt_1336739605",
               "title": "IRANIAN → THE US : Fight with artillery and tanks (Tehran, Tehran, Iran)",
               "title_en": "IRANIAN → THE US : Fight with artillery and tanks (Tehran, Tehran, Iran)",
@@ -4304,6 +4172,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1339890353",
+              "title": "ALBANIA → nan : Use conventional military force, not specified below (Tirana, Tirane, Albania)",
+              "title_en": "ALBANIA → nan : Use conventional military force, not specified below (Tirana, Tirane, Albania)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ALBANIA / nan. Location: Tirana, Tirane, Albania. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ALBANIA / nan. Location: Tirana, Tirane, Albania. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "albeu.com",
+              "date": "2026-12-27",
+              "url": "https://albeu.com/english/rama-tells-german-newspaper-organized-crime-recruited-minors-for-protests-with-promises-to-forgive-debts/1156974/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339890353",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ALBANIA",
+                "actor2": "nan",
+                "actor1_country": "ALB",
+                "actor2_country": "nan",
+                "geo_lat": 41.3275,
+                "geo_lon": 19.8189,
+                "geo_name": "Tirana, Tirane, Albania"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4773,6 +4674,40 @@
                 "actor2": "SUDAN",
                 "actor1_country": "nan",
                 "actor2_country": "SDN",
+                "geo_lat": 15.5881,
+                "geo_lon": 32.5342,
+                "geo_name": "Khartoum, Al Khartum, Sudan"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
+            },
+            {
+              "id": "gdelt_1339890619",
+              "title": "SUDAN → ARMY : Use conventional military force, not specified below (Khartoum, Al Khartum, Sudan)",
+              "title_en": "SUDAN → ARMY : Use conventional military force, not specified below (Khartoum, Al Khartum, Sudan)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: SUDAN / ARMY. Location: Khartoum, Al Khartum, Sudan. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: SUDAN / ARMY. Location: Khartoum, Al Khartum, Sudan. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "kenya-today.com",
+              "date": "2026-12-27",
+              "url": "https://kenya-today.com/report-nearly-5000-flee-eastern-sudan-as-fighting-spikes-and-ethiopiasudan-dispute-deepens-48301/",
+              "primary_conflict": "sudan",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1339890619",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "SUDAN",
+                "actor2": "ARMY",
+                "actor1_country": "SDN",
+                "actor2_country": "nan",
                 "geo_lat": 15.5881,
                 "geo_lon": 32.5342,
                 "geo_name": "Khartoum, Al Khartum, Sudan"
@@ -5677,13 +5612,13 @@
     }
   },
   "stats": {
-    "total_items": 159,
+    "total_items": 157,
     "sources": {
-      "gdelt": 159
+      "gdelt": 157
     },
     "date_range": {
-      "from": "2026-11-27",
-      "to": "2026-12-26"
+      "from": "2026-11-28",
+      "to": "2026-12-27"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",

@@ -1,350 +1,50 @@
 {
-  "generated_at": "2026-12-27T12:56:18+00:00",
-  "reference_date": "2026-12-26",
+  "generated_at": "2026-12-28T15:55:26+00:00",
+  "reference_date": "2026-12-27",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
       "name_en": "Russia-Ukraine",
       "metrics": {
         "event_frequency": {
-          "today": 4,
-          "baseline": 1.1,
-          "baseline_days": 7,
-          "delta_pct": 250,
-          "flag": "elevated",
-          "label": "事件频率",
-          "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
-              "date": "2026-12-14",
-              "count": 7
-            },
-            {
-              "date": "2026-12-15",
-              "count": 0
-            },
-            {
-              "date": "2026-12-16",
-              "count": 2
-            },
-            {
-              "date": "2026-12-17",
-              "count": 0
-            },
-            {
-              "date": "2026-12-18",
-              "count": 3
-            },
-            {
-              "date": "2026-12-19",
-              "count": 1
-            },
-            {
-              "date": "2026-12-20",
-              "count": 0
-            },
-            {
-              "date": "2026-12-21",
-              "count": 0
-            },
-            {
-              "date": "2026-12-22",
-              "count": 3
-            },
-            {
-              "date": "2026-12-23",
-              "count": 2
-            },
-            {
-              "date": "2026-12-24",
-              "count": 1
-            },
-            {
-              "date": "2026-12-25",
-              "count": 1
-            },
-            {
-              "date": "2026-12-26",
-              "count": 4
-            }
-          ]
-        },
-        "critical_count": {
           "today": 0,
-          "baseline": 0.0,
-          "baseline_days": 7,
-          "delta_pct": 0,
-          "flag": "normal",
-          "label": "关键事件",
-          "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
-              "date": "2026-12-14",
-              "count": 0
-            },
-            {
-              "date": "2026-12-15",
-              "count": 0
-            },
-            {
-              "date": "2026-12-16",
-              "count": 0
-            },
-            {
-              "date": "2026-12-17",
-              "count": 0
-            },
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
-              "date": "2026-12-19",
-              "count": 0
-            },
-            {
-              "date": "2026-12-20",
-              "count": 0
-            },
-            {
-              "date": "2026-12-21",
-              "count": 0
-            },
-            {
-              "date": "2026-12-22",
-              "count": 0
-            },
-            {
-              "date": "2026-12-23",
-              "count": 0
-            },
-            {
-              "date": "2026-12-24",
-              "count": 0
-            },
-            {
-              "date": "2026-12-25",
-              "count": 0
-            },
-            {
-              "date": "2026-12-26",
-              "count": 0
-            }
-          ]
-        },
-        "escalation_trend": {
-          "today": 50,
-          "yesterday": 51,
-          "delta": -1,
-          "flag": "normal",
-          "label": "升级指数"
-        }
-      },
-      "warnings": [
-        "event_frequency"
-      ]
-    },
-    "israel-palestine": {
-      "name": "巴以冲突",
-      "name_en": "Israel-Palestine",
-      "metrics": {
-        "event_frequency": {
-          "today": 7,
-          "baseline": 1.9,
-          "baseline_days": 7,
-          "delta_pct": 277,
-          "flag": "elevated",
-          "label": "事件频率",
-          "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 6
-            },
-            {
-              "date": "2026-12-14",
-              "count": 3
-            },
-            {
-              "date": "2026-12-15",
-              "count": 0
-            },
-            {
-              "date": "2026-12-16",
-              "count": 0
-            },
-            {
-              "date": "2026-12-17",
-              "count": 4
-            },
-            {
-              "date": "2026-12-18",
-              "count": 4
-            },
-            {
-              "date": "2026-12-19",
-              "count": 2
-            },
-            {
-              "date": "2026-12-20",
-              "count": 0
-            },
-            {
-              "date": "2026-12-21",
-              "count": 1
-            },
-            {
-              "date": "2026-12-22",
-              "count": 7
-            },
-            {
-              "date": "2026-12-23",
-              "count": 2
-            },
-            {
-              "date": "2026-12-24",
-              "count": 0
-            },
-            {
-              "date": "2026-12-25",
-              "count": 1
-            },
-            {
-              "date": "2026-12-26",
-              "count": 7
-            }
-          ]
-        },
-        "critical_count": {
-          "today": 0,
-          "baseline": 0.0,
-          "baseline_days": 7,
-          "delta_pct": 0,
-          "flag": "normal",
-          "label": "关键事件",
-          "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
-              "date": "2026-12-14",
-              "count": 0
-            },
-            {
-              "date": "2026-12-15",
-              "count": 0
-            },
-            {
-              "date": "2026-12-16",
-              "count": 0
-            },
-            {
-              "date": "2026-12-17",
-              "count": 0
-            },
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
-              "date": "2026-12-19",
-              "count": 0
-            },
-            {
-              "date": "2026-12-20",
-              "count": 0
-            },
-            {
-              "date": "2026-12-21",
-              "count": 0
-            },
-            {
-              "date": "2026-12-22",
-              "count": 0
-            },
-            {
-              "date": "2026-12-23",
-              "count": 0
-            },
-            {
-              "date": "2026-12-24",
-              "count": 0
-            },
-            {
-              "date": "2026-12-25",
-              "count": 0
-            },
-            {
-              "date": "2026-12-26",
-              "count": 0
-            }
-          ]
-        },
-        "escalation_trend": {
-          "today": 47,
-          "yesterday": 50,
-          "delta": -3,
-          "flag": "normal",
-          "label": "升级指数"
-        }
-      },
-      "warnings": [
-        "event_frequency"
-      ]
-    },
-    "us-iran": {
-      "name": "美伊对峙",
-      "name_en": "US-Iran",
-      "metrics": {
-        "event_frequency": {
-          "today": 0,
-          "baseline": 1.3,
+          "baseline": 1.6,
           "baseline_days": 7,
           "delta_pct": -100,
           "flag": "depressed",
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
-              "count": 1
+              "count": 7
             },
             {
               "date": "2026-12-15",
-              "count": 3
+              "count": 0
             },
             {
               "date": "2026-12-16",
-              "count": 0
+              "count": 2
             },
             {
               "date": "2026-12-17",
-              "count": 3
+              "count": 0
             },
             {
               "date": "2026-12-18",
-              "count": 0
+              "count": 3
             },
             {
               "date": "2026-12-19",
-              "count": 0
+              "count": 1
             },
             {
               "date": "2026-12-20",
-              "count": 1
+              "count": 0
             },
             {
               "date": "2026-12-21",
-              "count": 1
+              "count": 0
             },
             {
               "date": "2026-12-22",
@@ -352,18 +52,22 @@
             },
             {
               "date": "2026-12-23",
-              "count": 1
+              "count": 2
             },
             {
               "date": "2026-12-24",
-              "count": 0
+              "count": 1
             },
             {
               "date": "2026-12-25",
-              "count": 3
+              "count": 1
             },
             {
               "date": "2026-12-26",
+              "count": 4
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -377,10 +81,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -431,13 +131,17 @@
             {
               "date": "2026-12-26",
               "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 69,
-          "yesterday": 54,
-          "delta": 15,
+          "today": 62,
+          "yesterday": 50,
+          "delta": 12,
           "flag": "rising",
           "label": "升级指数"
         }
@@ -447,25 +151,21 @@
         "escalation_trend"
       ]
     },
-    "sudan": {
-      "name": "苏丹内战",
-      "name_en": "Sudan Civil War",
+    "israel-palestine": {
+      "name": "巴以冲突",
+      "name_en": "Israel-Palestine",
       "metrics": {
         "event_frequency": {
           "today": 0,
-          "baseline": 0.4,
+          "baseline": 2.6,
           "baseline_days": 7,
           "delta_pct": -100,
-          "flag": "normal",
+          "flag": "depressed",
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
-              "count": 0
+              "count": 3
             },
             {
               "date": "2026-12-15",
@@ -477,15 +177,15 @@
             },
             {
               "date": "2026-12-17",
-              "count": 0
+              "count": 4
             },
             {
               "date": "2026-12-18",
-              "count": 0
+              "count": 4
             },
             {
               "date": "2026-12-19",
-              "count": 0
+              "count": 2
             },
             {
               "date": "2026-12-20",
@@ -493,26 +193,30 @@
             },
             {
               "date": "2026-12-21",
-              "count": 0
+              "count": 1
             },
             {
               "date": "2026-12-22",
-              "count": 1
+              "count": 7
             },
             {
               "date": "2026-12-23",
-              "count": 1
+              "count": 2
             },
             {
               "date": "2026-12-24",
-              "count": 1
-            },
-            {
-              "date": "2026-12-25",
               "count": 0
             },
             {
+              "date": "2026-12-25",
+              "count": 1
+            },
+            {
               "date": "2026-12-26",
+              "count": 7
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -526,9 +230,154 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
+              "date": "2026-12-14",
               "count": 0
             },
+            {
+              "date": "2026-12-15",
+              "count": 0
+            },
+            {
+              "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
+            },
+            {
+              "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
+            },
+            {
+              "date": "2026-12-21",
+              "count": 0
+            },
+            {
+              "date": "2026-12-22",
+              "count": 0
+            },
+            {
+              "date": "2026-12-23",
+              "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
+            },
+            {
+              "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
+            }
+          ]
+        },
+        "escalation_trend": {
+          "today": 71,
+          "yesterday": 47,
+          "delta": 24,
+          "flag": "rising",
+          "label": "升级指数"
+        }
+      },
+      "warnings": [
+        "event_frequency",
+        "escalation_trend"
+      ]
+    },
+    "us-iran": {
+      "name": "美伊对峙",
+      "name_en": "US-Iran",
+      "metrics": {
+        "event_frequency": {
+          "today": 1,
+          "baseline": 1.3,
+          "baseline_days": 7,
+          "delta_pct": -22,
+          "flag": "normal",
+          "label": "事件频率",
+          "histogram": [
+            {
+              "date": "2026-12-14",
+              "count": 1
+            },
+            {
+              "date": "2026-12-15",
+              "count": 3
+            },
+            {
+              "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 3
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
+            },
+            {
+              "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 1
+            },
+            {
+              "date": "2026-12-21",
+              "count": 1
+            },
+            {
+              "date": "2026-12-22",
+              "count": 3
+            },
+            {
+              "date": "2026-12-23",
+              "count": 1
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 3
+            },
+            {
+              "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 1
+            }
+          ]
+        },
+        "critical_count": {
+          "today": 0,
+          "baseline": 0.0,
+          "baseline_days": 7,
+          "delta_pct": 0,
+          "flag": "normal",
+          "label": "关键事件",
+          "histogram": [
             {
               "date": "2026-12-14",
               "count": 0
@@ -579,6 +428,156 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
+            }
+          ]
+        },
+        "escalation_trend": {
+          "today": 60,
+          "yesterday": 69,
+          "delta": -9,
+          "flag": "normal",
+          "label": "升级指数"
+        }
+      },
+      "warnings": []
+    },
+    "sudan": {
+      "name": "苏丹内战",
+      "name_en": "Sudan Civil War",
+      "metrics": {
+        "event_frequency": {
+          "today": 1,
+          "baseline": 0.4,
+          "baseline_days": 7,
+          "delta_pct": 133,
+          "flag": "normal",
+          "label": "事件频率",
+          "histogram": [
+            {
+              "date": "2026-12-14",
+              "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 0
+            },
+            {
+              "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
+            },
+            {
+              "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
+            },
+            {
+              "date": "2026-12-21",
+              "count": 0
+            },
+            {
+              "date": "2026-12-22",
+              "count": 1
+            },
+            {
+              "date": "2026-12-23",
+              "count": 1
+            },
+            {
+              "date": "2026-12-24",
+              "count": 1
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
+            },
+            {
+              "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 1
+            }
+          ]
+        },
+        "critical_count": {
+          "today": 0,
+          "baseline": 0.0,
+          "baseline_days": 7,
+          "delta_pct": 0,
+          "flag": "normal",
+          "label": "关键事件",
+          "histogram": [
+            {
+              "date": "2026-12-14",
+              "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 0
+            },
+            {
+              "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
+            },
+            {
+              "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
+            },
+            {
+              "date": "2026-12-21",
+              "count": 0
+            },
+            {
+              "date": "2026-12-22",
+              "count": 0
+            },
+            {
+              "date": "2026-12-23",
+              "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
+            },
+            {
+              "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -606,10 +605,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -659,6 +654,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -672,10 +671,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -725,6 +720,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -752,10 +751,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 2
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -805,6 +800,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -818,10 +817,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -872,13 +867,17 @@
             {
               "date": "2026-12-26",
               "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 41,
-          "yesterday": 15,
-          "delta": 26,
+          "today": 73,
+          "yesterday": 41,
+          "delta": 32,
           "flag": "rising",
           "label": "升级指数"
         }
@@ -900,10 +899,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -953,6 +948,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -966,10 +965,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -1019,6 +1014,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -1046,10 +1045,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -1099,6 +1094,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -1112,10 +1111,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-13",
-              "count": 0
-            },
-            {
               "date": "2026-12-14",
               "count": 0
             },
@@ -1165,6 +1160,10 @@
             },
             {
               "date": "2026-12-26",
+              "count": 0
+            },
+            {
+              "date": "2026-12-27",
               "count": 0
             }
           ]
@@ -1191,10 +1190,6 @@
           "flag": "normal",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 0
-            },
             {
               "date": "2026-12-14",
               "count": 0
@@ -1246,6 +1241,10 @@
             {
               "date": "2026-12-26",
               "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
             }
           ]
         },
@@ -1257,10 +1256,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-13",
-              "count": 0
-            },
             {
               "date": "2026-12-14",
               "count": 0
@@ -1312,6 +1307,10 @@
             {
               "date": "2026-12-26",
               "count": 0
+            },
+            {
+              "date": "2026-12-27",
+              "count": 0
             }
           ]
         },
@@ -1327,7 +1326,7 @@
     }
   },
   "total_warnings": 5,
-  "flagged_conflicts": 4,
+  "flagged_conflicts": 3,
   "thresholds": {
     "elevated_ratio": 2.0,
     "depressed_ratio": 0.5,
