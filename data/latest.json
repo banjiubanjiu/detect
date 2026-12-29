@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:55:26+00:00Z",
+  "updated_at": "2026-12-29T14:49:16+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -975,6 +975,105 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050520",
+              "title": "RUSSIAN → SETTLEMENT : Use conventional military force, not specified below (Kharkiv, Kharkivs'ka Oblast', Ukraine)",
+              "title_en": "RUSSIAN → SETTLEMENT : Use conventional military force, not specified below (Kharkiv, Kharkivs'ka Oblast', Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / SETTLEMENT. Location: Kharkiv, Kharkivs'ka Oblast', Ukraine. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / SETTLEMENT. Location: Kharkiv, Kharkivs'ka Oblast', Ukraine. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "news.az",
+              "date": "2026-12-28",
+              "url": "https://news.az/news/ukraine-strikes-russian-drone-hub-in-occupied-donetsk",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050520",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIAN",
+                "actor2": "SETTLEMENT",
+                "actor1_country": "RUS",
+                "actor2_country": "nan",
+                "geo_lat": 49.9808,
+                "geo_lon": 36.2527,
+                "geo_name": "Kharkiv, Kharkivs'ka Oblast', Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050512",
+              "title": "RUSSIAN → nan : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "title_en": "RUSSIAN → nan : Use conventional military force, not specified below (Kyiv, Kyyiv, Misto, Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / nan. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIAN / nan. Location: Kyiv, Kyyiv, Misto, Ukraine. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "kyivpost.com",
+              "date": "2026-12-28",
+              "url": "https://www.kyivpost.com/post/94126",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050512",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RUSSIAN",
+                "actor2": "nan",
+                "actor1_country": "RUS",
+                "actor2_country": "nan",
+                "geo_lat": 50.4333,
+                "geo_lon": 30.5167,
+                "geo_name": "Kyiv, Kyyiv, Misto, Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050374",
+              "title": "IRANIAN → IRAN : Use conventional military force, not specified below (Ukraine)",
+              "title_en": "IRANIAN → IRAN : Use conventional military force, not specified below (Ukraine)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: IRANIAN / IRAN. Location: Ukraine. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: IRANIAN / IRAN. Location: Ukraine. Goldstein Scale: -10.0. Mentioned in 1 sources.",
+              "source": "gdelt",
+              "source_label": "hubcityradio.com",
+              "date": "2026-12-28",
+              "url": "https://hubcityradio.com/senator-rounds-react-to-airstrike-at-cuba-early-monday/",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 1,
+                "sources": 1,
+                "articles": 1,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050374",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "IRANIAN",
+                "actor2": "IRAN",
+                "actor1_country": "IRN",
+                "actor2_country": "IRN",
+                "geo_lat": 49.0,
+                "geo_lon": 32.0,
+                "geo_name": "Ukraine"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -1410,6 +1509,72 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050442",
+              "title": "LATVIA → RUSSIAN : Expel or deport individuals (Kremlin, Moskva, Russia)",
+              "title_en": "LATVIA → RUSSIAN : Expel or deport individuals (Kremlin, Moskva, Russia)",
+              "summary": "GDELT Event: Expel or deport individuals. Actors: LATVIA / RUSSIAN. Location: Kremlin, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Expel or deport individuals. Actors: LATVIA / RUSSIAN. Location: Kremlin, Moskva, Russia. Goldstein Scale: -5.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "freemalaysiatoday.com",
+              "date": "2026-12-28",
+              "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/29/realism-about-baltic-war-risk",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050442",
+                "event_code": "174",
+                "cameo_desc": "Expel or deport individuals",
+                "actor1": "LATVIA",
+                "actor2": "RUSSIAN",
+                "actor1_country": "LVA",
+                "actor2_country": "RUS",
+                "geo_lat": 55.7522,
+                "geo_lon": 37.6156,
+                "geo_name": "Kremlin, Moskva, Russia"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050594",
+              "title": "DONETSK → RUSSIAN : Impose administrative sanctions, not specified below (Pantsir, Saratovskaya Oblast', Russia)",
+              "title_en": "DONETSK → RUSSIAN : Impose administrative sanctions, not specified below (Pantsir, Saratovskaya Oblast', Russia)",
+              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: DONETSK / RUSSIAN. Location: Pantsir, Saratovskaya Oblast', Russia. Goldstein Scale: -5.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: DONETSK / RUSSIAN. Location: Pantsir, Saratovskaya Oblast', Russia. Goldstein Scale: -5.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "kyivpost.com",
+              "date": "2026-12-28",
+              "url": "https://www.kyivpost.com/post/94122",
+              "primary_conflict": "russia-ukraine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050594",
+                "event_code": "172",
+                "cameo_desc": "Impose administrative sanctions, not specified below",
+                "actor1": "DONETSK",
+                "actor2": "RUSSIAN",
+                "actor1_country": "UKR",
+                "actor2_country": "RUS",
+                "geo_lat": 51.0239,
+                "geo_lon": 45.6969,
+                "geo_name": "Pantsir, Saratovskaya Oblast', Russia"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -1485,39 +1650,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1335500863",
-              "title": "TERRORIST → nan : Fight with small arms and light weapons (Jerusalem, Israel (general), Israel)",
-              "title_en": "TERRORIST → nan : Fight with small arms and light weapons (Jerusalem, Israel (general), Israel)",
-              "summary": "GDELT Event: Fight with small arms and light weapons. Actors: TERRORIST / nan. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "summary_en": "GDELT Event: Fight with small arms and light weapons. Actors: TERRORIST / nan. Location: Jerusalem, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 10 sources.",
-              "source": "gdelt",
-              "source_label": "theyeshivaworld.com",
-              "date": "2026-11-28",
-              "url": "https://www.theyeshivaworld.com/news/israel-news/2629478/idf-officer-wounded-terrorist-attempts-to-seize-officers-weapon-during-operation-in-shomron.html",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 10,
-                "sources": 1,
-                "articles": 10,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335500863",
-                "event_code": "193",
-                "cameo_desc": "Fight with small arms and light weapons",
-                "actor1": "TERRORIST",
-                "actor2": "nan",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 31.7667,
-                "geo_lon": 35.2333,
-                "geo_name": "Jerusalem, Israel (general), Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1335602804",
               "title": "nan → HAMAS : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
@@ -2470,6 +2602,72 @@
                 "geo_lat": 31.666667,
                 "geo_lon": 35.25,
                 "geo_name": "West Bank"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
+            },
+            {
+              "id": "gdelt_1340050421",
+              "title": "LEBANON → DEMONSTRATOR : Impose blockade, restrict movement (Bekaa, Béa, Lebanon)",
+              "title_en": "LEBANON → DEMONSTRATOR : Impose blockade, restrict movement (Bekaa, Béa, Lebanon)",
+              "summary": "GDELT Event: Impose blockade, restrict movement. Actors: LEBANON / DEMONSTRATOR. Location: Bekaa, Béa, Lebanon. Goldstein Scale: -9.5. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Impose blockade, restrict movement. Actors: LEBANON / DEMONSTRATOR. Location: Bekaa, Béa, Lebanon. Goldstein Scale: -9.5. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "news.az",
+              "date": "2026-12-28",
+              "url": "https://news.az/news/hezbollah-supporters-block-beirut-roads-as-protests-enter-28th-day",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -9.5
+              },
+              "gdelt_meta": {
+                "event_id": "1340050421",
+                "event_code": "191",
+                "cameo_desc": "Impose blockade, restrict movement",
+                "actor1": "LEBANON",
+                "actor2": "DEMONSTRATOR",
+                "actor1_country": "LBN",
+                "actor2_country": "nan",
+                "geo_lat": 33.6667,
+                "geo_lon": 35.8333,
+                "geo_name": "Bekaa, Béa, Lebanon"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050376",
+              "title": "IRAN → ISRAEL : Use conventional military force, not specified below (United Arab Emirates)",
+              "title_en": "IRAN → ISRAEL : Use conventional military force, not specified below (United Arab Emirates)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: IRAN / ISRAEL. Location: United Arab Emirates. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: IRAN / ISRAEL. Location: United Arab Emirates. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "foreignpolicy.com",
+              "date": "2026-12-28",
+              "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050376",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "IRAN",
+                "actor2": "ISRAEL",
+                "actor1_country": "IRN",
+                "actor2_country": "ISR",
+                "geo_lat": 24.0,
+                "geo_lon": 54.0,
+                "geo_name": "United Arab Emirates"
               },
               "admiralty_source": "B",
               "admiralty_info": 3,
@@ -4205,6 +4403,39 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340050687",
+              "title": "UNITED STATES → IRAN : Use conventional military force, not specified below (Baghdad, Baghdad, Iraq)",
+              "title_en": "UNITED STATES → IRAN : Use conventional military force, not specified below (Baghdad, Baghdad, Iraq)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: UNITED STATES / IRAN. Location: Baghdad, Baghdad, Iraq. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: UNITED STATES / IRAN. Location: Baghdad, Baghdad, Iraq. Goldstein Scale: -10.0. Mentioned in 2 sources.",
+              "source": "gdelt",
+              "source_label": "news.az",
+              "date": "2026-12-28",
+              "url": "https://news.az/news/us-urges-baghdad-to-disband-pro-iran-groups",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 2,
+                "sources": 1,
+                "articles": 2,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050687",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "UNITED STATES",
+                "actor2": "IRAN",
+                "actor1_country": "USA",
+                "actor2_country": "IRN",
+                "geo_lat": 33.3386,
+                "geo_lon": 44.3939,
+                "geo_name": "Baghdad, Baghdad, Iraq"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -4212,39 +4443,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1335500821",
-              "title": "ISLAM → JUDAISM : Impose administrative sanctions, not specified below (Iran)",
-              "title_en": "ISLAM → JUDAISM : Impose administrative sanctions, not specified below (Iran)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISLAM / JUDAISM. Location: Iran. Goldstein Scale: -5.0. Mentioned in 5 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISLAM / JUDAISM. Location: Iran. Goldstein Scale: -5.0. Mentioned in 5 sources.",
-              "source": "gdelt",
-              "source_label": "collider.com",
-              "date": "2026-11-28",
-              "url": "https://collider.com/movies-you-cannot-watch/",
-              "primary_conflict": "us-iran",
-              "metrics": {
-                "mentions": 5,
-                "sources": 1,
-                "articles": 5,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1335500821",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "ISLAM",
-                "actor2": "JUDAISM",
-                "actor1_country": "nan",
-                "actor2_country": "nan",
-                "geo_lat": 32.0,
-                "geo_lon": 53.0,
-                "geo_name": "Iran"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1336511145",
               "title": "CRIMINAL → nan : Arrest, detain, or charge with legal action (Tehran, Tehran, Iran)",
@@ -5294,7 +5492,42 @@
         "military": {
           "label": "军事动态",
           "icon": "⚔️",
-          "items": []
+          "items": [
+            {
+              "id": "gdelt_1340050029",
+              "title": "WORLD HEALTH ORGANIZATION → nan : Use conventional military force, not specified below (Congo)",
+              "title_en": "WORLD HEALTH ORGANIZATION → nan : Use conventional military force, not specified below (Congo)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: WORLD HEALTH ORGANIZATION / nan. Location: Congo. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: WORLD HEALTH ORGANIZATION / nan. Location: Congo. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "arabtimesonline.com",
+              "date": "2026-12-21",
+              "url": "https://www.arabtimesonline.com/news/congo-ebola-outbreak-tops-14000-cases-death-toll-exceeds-7000/",
+              "primary_conflict": "congo-drc",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050029",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "WORLD HEALTH ORGANIZATION",
+                "actor2": "nan",
+                "actor1_country": "nan",
+                "actor2_country": "nan",
+                "geo_lat": -1.0,
+                "geo_lon": 15.0,
+                "geo_name": "Congo"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
+            }
+          ]
         },
         "diplomacy": {
           "label": "外交谈判",
@@ -5475,13 +5708,82 @@
               "admiralty_info": 3,
               "admiralty_code": "C3",
               "criticality": "background"
+            },
+            {
+              "id": "gdelt_1340050556",
+              "title": "RIYADH → REBEL GROUP : Use conventional military force, not specified below (Syria)",
+              "title_en": "RIYADH → REBEL GROUP : Use conventional military force, not specified below (Syria)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RIYADH / REBEL GROUP. Location: Syria. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RIYADH / REBEL GROUP. Location: Syria. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "rigzone.com",
+              "date": "2026-12-28",
+              "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/",
+              "primary_conflict": "syria",
+              "metrics": {
+                "mentions": 3,
+                "sources": 1,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050556",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "RIYADH",
+                "actor2": "REBEL GROUP",
+                "actor1_country": "SAU",
+                "actor2_country": "nan",
+                "geo_lat": 35.0,
+                "geo_lon": 38.0,
+                "geo_name": "Syria"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
             }
           ]
         },
         "diplomacy": {
           "label": "外交谈判",
           "icon": "🕊️",
-          "items": []
+          "items": [
+            {
+              "id": "gdelt_1340050415",
+              "title": "KUWAIT CITY → SCHOOL : Arrest, detain, or charge with legal action (Syria)",
+              "title_en": "KUWAIT CITY → SCHOOL : Arrest, detain, or charge with legal action (Syria)",
+              "summary": "GDELT Event: Arrest, detain, or charge with legal action. Actors: KUWAIT CITY / SCHOOL. Location: Syria. Goldstein Scale: -5.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Arrest, detain, or charge with legal action. Actors: KUWAIT CITY / SCHOOL. Location: Syria. Goldstein Scale: -5.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "arabtimesonline.com",
+              "date": "2026-12-28",
+              "url": "https://www.arabtimesonline.com/news/kuwait-court-refrains-from-punishing-two-syrian-sisters-over-exam-cheating/",
+              "primary_conflict": "syria",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -5.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340050415",
+                "event_code": "173",
+                "cameo_desc": "Arrest, detain, or charge with legal action",
+                "actor1": "KUWAIT CITY",
+                "actor2": "SCHOOL",
+                "actor1_country": "KWT",
+                "actor2_country": "nan",
+                "geo_lat": 35.0,
+                "geo_lon": 38.0,
+                "geo_name": "Syria"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3",
+              "criticality": "background"
+            }
+          ]
         },
         "opinion": {
           "label": "舆论热点",
@@ -5612,13 +5914,13 @@
     }
   },
   "stats": {
-    "total_items": 157,
+    "total_items": 166,
     "sources": {
-      "gdelt": 157
+      "gdelt": 166
     },
     "date_range": {
-      "from": "2026-11-28",
-      "to": "2026-12-27"
+      "from": "2026-11-29",
+      "to": "2026-12-28"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",
