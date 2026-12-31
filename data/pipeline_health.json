@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T13:56:29+00:00",
-  "latest_updated_at": "2026-12-30T13:56:28.915380+00:00",
-  "total_unique_items": 171,
+  "generated_at": "2026-12-31T14:08:23+00:00",
+  "latest_updated_at": "2026-12-31T14:08:23.509869+00:00",
+  "total_unique_items": 178,
   "by_source": {
-    "gdelt": 171
+    "gdelt": 178
   },
   "top_domains": {
     "theyeshivaworld.com": {
@@ -26,11 +26,6 @@
       "last_date": "2026-12-29",
       "orphans": 0
     },
-    "jpost.com": {
-      "count": 4,
-      "last_date": "2026-12-17",
-      "orphans": 0
-    },
     "news.antiwar.com": {
       "count": 4,
       "last_date": "2026-12-13",
@@ -51,9 +46,19 @@
       "last_date": "2026-12-18",
       "orphans": 0
     },
+    "jpost.com": {
+      "count": 3,
+      "last_date": "2026-12-17",
+      "orphans": 0
+    },
     "pjmedia.com": {
       "count": 3,
       "last_date": "2026-12-15",
+      "orphans": 0
+    },
+    "nationofchange.org": {
+      "count": 3,
+      "last_date": "2026-12-30",
       "orphans": 0
     },
     "christiandaily.com": {
@@ -100,18 +105,9 @@
       "count": 2,
       "last_date": "2026-12-26",
       "orphans": 0
-    },
-    "kyivpost.com": {
-      "count": 2,
-      "last_date": "2026-12-28",
-      "orphans": 0
     }
   },
   "date_histogram": [
-    {
-      "date": "2026-12-17",
-      "count": 8
-    },
     {
       "date": "2026-12-18",
       "count": 8
@@ -162,17 +158,21 @@
     },
     {
       "date": "2026-12-30",
+      "count": 10
+    },
+    {
+      "date": "2026-12-31",
       "count": 0
     }
   ],
   "llm_coverage": {
-    "total": 171,
-    "criticality_coverage": 0.152,
+    "total": 178,
+    "criticality_coverage": 0.1404,
     "title_en_coverage": 1.0,
     "summary_en_coverage": 1.0,
     "clustered": 0,
     "cross_bias_items": 0,
-    "missing_criticality": 145,
+    "missing_criticality": 153,
     "missing_title_en": 0,
     "missing_summary_en": 0
   },
@@ -186,8 +186,8 @@
     {
       "code": "high_missing_criticality",
       "severity": "warn",
-      "message": "BLUF 缺失率 84.8% (>5%)",
-      "missing": 145
+      "message": "BLUF 缺失率 86.0% (>5%)",
+      "missing": 153
     }
   ],
   "status": "degraded"
