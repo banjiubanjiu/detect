@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:47:20+00:00Z",
+  "updated_at": "2027-01-02T13:19:56+00:00Z",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -19,39 +19,6 @@
           "label": "军事动态",
           "icon": "⚔️",
           "items": [
-            {
-              "id": "gdelt_1336145294",
-              "title": "RUSSIA → nan : Use conventional military force, not specified below (Russia)",
-              "title_en": "RUSSIA → nan : Use conventional military force, not specified below (Russia)",
-              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / nan. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: RUSSIA / nan. Location: Russia. Goldstein Scale: -10.0. Mentioned in 2 sources.",
-              "source": "gdelt",
-              "source_label": "article.wn.com",
-              "date": "2026-12-02",
-              "url": "https://article.wn.com/view/2026/12/02/Russian_attacks_target_Ukrainian_railways_buses_and_ports_as_e/",
-              "primary_conflict": "russia-ukraine",
-              "metrics": {
-                "mentions": 2,
-                "sources": 1,
-                "articles": 2,
-                "goldstein": -10.0
-              },
-              "gdelt_meta": {
-                "event_id": "1336145294",
-                "event_code": "190",
-                "cameo_desc": "Use conventional military force, not specified below",
-                "actor1": "RUSSIA",
-                "actor2": "nan",
-                "actor1_country": "RUS",
-                "actor2_country": "nan",
-                "geo_lat": 60.0,
-                "geo_lon": 100.0,
-                "geo_name": "Russia"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1336334919",
               "title": "RUSSIA → CIVILIAN : Use conventional military force, not specified below (Kiev, Ukraine (general), Ukraine)",
@@ -2738,6 +2705,270 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628914",
+              "title": "ISRAELI → MILITARY : Use conventional military force, not specified below (Cuba)",
+              "title_en": "ISRAELI → MILITARY : Use conventional military force, not specified below (Cuba)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Cuba. Goldstein Scale: -10.0. Mentioned in 12 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Cuba. Goldstein Scale: -10.0. Mentioned in 12 sources.",
+              "source": "gdelt",
+              "source_label": "newsday.com",
+              "date": "2027-01-01",
+              "url": "https://www.newsday.com/news/nation/iran-us-strikes-explosions-x50046",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 12,
+                "sources": 4,
+                "articles": 12,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628914",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "MILITARY",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 22.0,
+                "geo_lon": -79.5,
+                "geo_name": "Cuba"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628880",
+              "title": "ISRAEL → IRAN : Attempt to assassinate (Israel)",
+              "title_en": "ISRAEL → IRAN : Attempt to assassinate (Israel)",
+              "summary": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRAN. Location: Israel. Goldstein Scale: -8.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRAN. Location: Israel. Goldstein Scale: -8.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "thehindu.com",
+              "date": "2027-01-01",
+              "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 10,
+                "sources": 2,
+                "articles": 10,
+                "goldstein": -8.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628880",
+                "event_code": "185",
+                "cameo_desc": "Attempt to assassinate",
+                "actor1": "ISRAEL",
+                "actor2": "IRAN",
+                "actor1_country": "ISR",
+                "actor2_country": "IRN",
+                "geo_lat": 31.5,
+                "geo_lon": 34.75,
+                "geo_name": "Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628891",
+              "title": "ISRAELI → MILITARY : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "title_en": "ISRAELI → MILITARY : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "chicagotribune.com",
+              "date": "2027-01-01",
+              "url": "https://www.chicagotribune.com/2027/01/01/us-iran-strikes/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 8,
+                "sources": 5,
+                "articles": 8,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628891",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "MILITARY",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628878",
+              "title": "ISRAEL → IRANIAN : Attempt to assassinate (Washington, District of Columbia, United States)",
+              "title_en": "ISRAEL → IRANIAN : Attempt to assassinate (Washington, District of Columbia, United States)",
+              "summary": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRANIAN. Location: Washington, District of Columbia, United States. Goldstein Scale: -8.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRANIAN. Location: Washington, District of Columbia, United States. Goldstein Scale: -8.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "tribuneindia.com",
+              "date": "2027-01-01",
+              "url": "https://www.tribuneindia.com/news/world/israel-attempted-to-assassinate-iranian-supreme-leader-mojtaba-khamenei-in-fresh-strikes-in-masshad-report/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -8.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628878",
+                "event_code": "185",
+                "cameo_desc": "Attempt to assassinate",
+                "actor1": "ISRAEL",
+                "actor2": "IRANIAN",
+                "actor1_country": "ISR",
+                "actor2_country": "IRN",
+                "geo_lat": 38.8951,
+                "geo_lon": -77.0364,
+                "geo_name": "Washington, District of Columbia, United States"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628913",
+              "title": "ISRAELI → MILITARY : Use conventional military force, not specified below (Israel)",
+              "title_en": "ISRAELI → MILITARY : Use conventional military force, not specified below (Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: ISRAELI / MILITARY. Location: Israel. Goldstein Scale: -10.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "koco.com",
+              "date": "2027-01-01",
+              "url": "https://www.koco.com/article/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/74828073",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 2,
+                "articles": 6,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628913",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "ISRAELI",
+                "actor2": "MILITARY",
+                "actor1_country": "ISR",
+                "actor2_country": "nan",
+                "geo_lat": 31.5,
+                "geo_lon": 34.75,
+                "geo_name": "Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628875",
+              "title": "ISRAEL → IRAN : Attempt to assassinate (Mashhad, (IR30), Iran)",
+              "title_en": "ISRAEL → IRAN : Attempt to assassinate (Mashhad, (IR30), Iran)",
+              "summary": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRAN. Location: Mashhad, (IR30), Iran. Goldstein Scale: -8.0. Mentioned in 6 sources.",
+              "summary_en": "GDELT Event: Attempt to assassinate. Actors: ISRAEL / IRAN. Location: Mashhad, (IR30), Iran. Goldstein Scale: -8.0. Mentioned in 6 sources.",
+              "source": "gdelt",
+              "source_label": "cedarnews.net",
+              "date": "2027-01-01",
+              "url": "https://cedarnews.net/newstasks/1390800/initial-reports-say-the-supreme-leader-ayatollah-mojtaba-khamenei-was-killed/",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 6,
+                "sources": 1,
+                "articles": 6,
+                "goldstein": -8.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628875",
+                "event_code": "185",
+                "cameo_desc": "Attempt to assassinate",
+                "actor1": "ISRAEL",
+                "actor2": "IRAN",
+                "actor1_country": "ISR",
+                "actor2_country": "IRN",
+                "geo_lat": 36.297,
+                "geo_lon": 59.6062,
+                "geo_name": "Mashhad, (IR30), Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628952",
+              "title": "SPOKESMAN → PALESTINIAN : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "title_en": "SPOKESMAN → PALESTINIAN : Use conventional military force, not specified below (Gaza, Israel (general), Israel)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: SPOKESMAN / PALESTINIAN. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: SPOKESMAN / PALESTINIAN. Location: Gaza, Israel (general), Israel. Goldstein Scale: -10.0. Mentioned in 4 sources.",
+              "source": "gdelt",
+              "source_label": "presstv.co.uk",
+              "date": "2027-01-01",
+              "url": "https://www.presstv.co.uk/Detail/2027/01/01/784615/iran-foreign-ministry-spokesman-condemns-israeli-attacks-on-gaza-on-new-years-day",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 4,
+                "sources": 1,
+                "articles": 4,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628952",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "SPOKESMAN",
+                "actor2": "PALESTINIAN",
+                "actor1_country": "nan",
+                "actor2_country": "PSE",
+                "geo_lat": 31.4167,
+                "geo_lon": 34.3333,
+                "geo_name": "Gaza, Israel (general), Israel"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628968",
+              "title": "MILITARY → ISRAEL : Fight with artillery and tanks (Israel)",
+              "title_en": "MILITARY → ISRAEL : Fight with artillery and tanks (Israel)",
+              "summary": "GDELT Event: Fight with artillery and tanks. Actors: MILITARY / ISRAEL. Location: Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: MILITARY / ISRAEL. Location: Israel. Goldstein Scale: -10.0. Mentioned in 3 sources.",
+              "source": "gdelt",
+              "source_label": "dw.com",
+              "date": "2027-01-01",
+              "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203",
+              "primary_conflict": "israel-palestine",
+              "metrics": {
+                "mentions": 3,
+                "sources": 3,
+                "articles": 3,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628968",
+                "event_code": "194",
+                "cameo_desc": "Fight with artillery and tanks",
+                "actor1": "MILITARY",
+                "actor2": "ISRAEL",
+                "actor1_country": "nan",
+                "actor2_country": "ISR",
+                "geo_lat": 31.5,
+                "geo_lon": 34.75,
+                "geo_name": "Israel"
+              },
+              "admiralty_source": "B",
+              "admiralty_info": 3,
+              "admiralty_code": "B3"
             }
           ]
         },
@@ -2745,39 +2976,6 @@
           "label": "外交谈判",
           "icon": "🕊️",
           "items": [
-            {
-              "id": "gdelt_1336145089",
-              "title": "ISRAEL → nan : Impose administrative sanctions, not specified below (Givat Haviva, H_efa, Israel)",
-              "title_en": "ISRAEL → nan : Impose administrative sanctions, not specified below (Givat Haviva, H_efa, Israel)",
-              "summary": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISRAEL / nan. Location: Givat Haviva, H_efa, Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "summary_en": "GDELT Event: Impose administrative sanctions, not specified below. Actors: ISRAEL / nan. Location: Givat Haviva, H_efa, Israel. Goldstein Scale: -5.0. Mentioned in 1 sources.",
-              "source": "gdelt",
-              "source_label": "washingtonjewishweek.com",
-              "date": "2026-12-02",
-              "url": "https://washingtonjewishweek.com/adas-israels-sami-jinich-envisions-a-peaceful-future-in-the-middle-east/",
-              "primary_conflict": "israel-palestine",
-              "metrics": {
-                "mentions": 1,
-                "sources": 1,
-                "articles": 1,
-                "goldstein": -5.0
-              },
-              "gdelt_meta": {
-                "event_id": "1336145089",
-                "event_code": "172",
-                "cameo_desc": "Impose administrative sanctions, not specified below",
-                "actor1": "ISRAEL",
-                "actor2": "nan",
-                "actor1_country": "ISR",
-                "actor2_country": "nan",
-                "geo_lat": 32.4573,
-                "geo_lon": 35.0214,
-                "geo_name": "Givat Haviva, H_efa, Israel"
-              },
-              "admiralty_source": "C",
-              "admiralty_info": 3,
-              "admiralty_code": "C3"
-            },
             {
               "id": "gdelt_1336511464",
               "title": "SWEDEN → SWEDEN : Arrest, detain, or charge with legal action (Gaza, Israel (general), Israel)",
@@ -4568,6 +4766,138 @@
               "admiralty_source": "C",
               "admiralty_info": 3,
               "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628824",
+              "title": "IRANIAN → nan : Use conventional military force, not specified below (Mashhad, (IR30), Iran)",
+              "title_en": "IRANIAN → nan : Use conventional military force, not specified below (Mashhad, (IR30), Iran)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: IRANIAN / nan. Location: Mashhad, (IR30), Iran. Goldstein Scale: -10.0. Mentioned in 12 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: IRANIAN / nan. Location: Mashhad, (IR30), Iran. Goldstein Scale: -10.0. Mentioned in 12 sources.",
+              "source": "gdelt",
+              "source_label": "abc.net.au",
+              "date": "2027-01-01",
+              "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 12,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628824",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "IRANIAN",
+                "actor2": "nan",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 36.297,
+                "geo_lon": 59.6062,
+                "geo_name": "Mashhad, (IR30), Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628826",
+              "title": "IRAN → TRAVELER : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "title_en": "IRAN → TRAVELER : Use conventional military force, not specified below (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Use conventional military force, not specified below. Actors: IRAN / TRAVELER. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "summary_en": "GDELT Event: Use conventional military force, not specified below. Actors: IRAN / TRAVELER. Location: Tehran, Tehran, Iran. Goldstein Scale: -10.0. Mentioned in 10 sources.",
+              "source": "gdelt",
+              "source_label": "eturbonews.com",
+              "date": "2027-01-01",
+              "url": "https://eturbonews.com/iran-war-restarted-dubai-qatar-tourism-cuba-january-2027/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 10,
+                "sources": 1,
+                "articles": 10,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628826",
+                "event_code": "190",
+                "cameo_desc": "Use conventional military force, not specified below",
+                "actor1": "IRAN",
+                "actor2": "TRAVELER",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628825",
+              "title": "IRAN → nan : Fight with artillery and tanks (Kermanshah, Kermanshah, Iran)",
+              "title_en": "IRAN → nan : Fight with artillery and tanks (Kermanshah, Kermanshah, Iran)",
+              "summary": "GDELT Event: Fight with artillery and tanks. Actors: IRAN / nan. Location: Kermanshah, Kermanshah, Iran. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "summary_en": "GDELT Event: Fight with artillery and tanks. Actors: IRAN / nan. Location: Kermanshah, Kermanshah, Iran. Goldstein Scale: -10.0. Mentioned in 8 sources.",
+              "source": "gdelt",
+              "source_label": "cedarnews.net",
+              "date": "2027-01-01",
+              "url": "https://cedarnews.net/newstasks/1390773/four-ballistic-missile-launches-reported-in-kermanshah-iran/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 8,
+                "sources": 1,
+                "articles": 8,
+                "goldstein": -10.0
+              },
+              "gdelt_meta": {
+                "event_id": "1340628825",
+                "event_code": "194",
+                "cameo_desc": "Fight with artillery and tanks",
+                "actor1": "IRAN",
+                "actor2": "nan",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 34.3142,
+                "geo_lon": 47.065,
+                "geo_name": "Kermanshah, Kermanshah, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
+            },
+            {
+              "id": "gdelt_1340628840",
+              "title": "TEHRAN → CONGRESS : Occupy territory (Tehran, Tehran, Iran)",
+              "title_en": "TEHRAN → CONGRESS : Occupy territory (Tehran, Tehran, Iran)",
+              "summary": "GDELT Event: Occupy territory. Actors: TEHRAN / CONGRESS. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 7 sources.",
+              "summary_en": "GDELT Event: Occupy territory. Actors: TEHRAN / CONGRESS. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 7 sources.",
+              "source": "gdelt",
+              "source_label": "nypost.com",
+              "date": "2027-01-01",
+              "url": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
+              "primary_conflict": "us-iran",
+              "metrics": {
+                "mentions": 7,
+                "sources": 1,
+                "articles": 7,
+                "goldstein": -9.5
+              },
+              "gdelt_meta": {
+                "event_id": "1340628840",
+                "event_code": "192",
+                "cameo_desc": "Occupy territory",
+                "actor1": "TEHRAN",
+                "actor2": "CONGRESS",
+                "actor1_country": "IRN",
+                "actor2_country": "nan",
+                "geo_lat": 35.75,
+                "geo_lon": 51.5148,
+                "geo_name": "Tehran, Tehran, Iran"
+              },
+              "admiralty_source": "C",
+              "admiralty_info": 3,
+              "admiralty_code": "C3"
             }
           ]
         },
@@ -5976,13 +6306,13 @@
     }
   },
   "stats": {
-    "total_items": 168,
+    "total_items": 178,
     "sources": {
-      "gdelt": 168
+      "gdelt": 178
     },
     "date_range": {
-      "from": "2026-12-02",
-      "to": "2026-12-31"
+      "from": "2026-12-03",
+      "to": "2027-01-01"
     }
   },
   "briefing": "全球安全局势日益复杂，多条战线同时燃起。乌克兰战场的僵持与烈度不减，牵制了西方大量资源，客观上为其他地区的冲突创造了空间。巴以冲突、美伊对峙和黎以冲突呈现联动升级趋势，中东地区可能面临更大范围的动荡。与此同时，非洲的苏丹内战和刚果(金)冲突持续消耗地区资源，人道主义危机加剧。亚洲方面，缅甸内战胶着，台海局势依旧紧张，地缘政治风险不容忽视。",

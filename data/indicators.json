@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:47:20+00:00",
-  "reference_date": "2026-12-31",
+  "generated_at": "2027-01-02T13:19:56+00:00",
+  "reference_date": "2027-01-01",
   "conflicts": {
     "russia-ukraine": {
       "name": "俄乌战争",
@@ -8,16 +8,12 @@
       "metrics": {
         "event_frequency": {
           "today": 0,
-          "baseline": 1.9,
+          "baseline": 1.7,
           "baseline_days": 7,
           "delta_pct": -100,
           "flag": "depressed",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 3
-            },
             {
               "date": "2026-12-19",
               "count": 1
@@ -69,6 +65,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -80,10 +80,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -135,13 +131,17 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 64,
-          "yesterday": 71,
-          "delta": -7,
+          "today": 68,
+          "yesterday": 64,
+          "delta": 4,
           "flag": "normal",
           "label": "升级指数"
         }
@@ -155,17 +155,13 @@
       "name_en": "Israel-Palestine",
       "metrics": {
         "event_frequency": {
-          "today": 0,
+          "today": 8,
           "baseline": 2.4,
           "baseline_days": 7,
-          "delta_pct": -100,
-          "flag": "depressed",
+          "delta_pct": 229,
+          "flag": "elevated",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 4
-            },
             {
               "date": "2026-12-19",
               "count": 2
@@ -217,6 +213,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 8
             }
           ]
         },
@@ -228,10 +228,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -283,20 +279,23 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 62,
-          "yesterday": 46,
-          "delta": 16,
-          "flag": "rising",
+          "today": 67,
+          "yesterday": 62,
+          "delta": 5,
+          "flag": "normal",
           "label": "升级指数"
         }
       },
       "warnings": [
-        "event_frequency",
-        "escalation_trend"
+        "event_frequency"
       ]
     },
     "us-iran": {
@@ -304,17 +303,13 @@
       "name_en": "US-Iran",
       "metrics": {
         "event_frequency": {
-          "today": 1,
-          "baseline": 1.3,
+          "today": 4,
+          "baseline": 1.4,
           "baseline_days": 7,
-          "delta_pct": -22,
-          "flag": "normal",
+          "delta_pct": 180,
+          "flag": "elevated",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -366,6 +361,10 @@
             {
               "date": "2026-12-31",
               "count": 1
+            },
+            {
+              "date": "2027-01-01",
+              "count": 4
             }
           ]
         },
@@ -377,10 +376,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -432,18 +427,23 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 72,
-          "yesterday": 47,
-          "delta": 25,
-          "flag": "rising",
+          "today": 53,
+          "yesterday": 72,
+          "delta": -19,
+          "flag": "falling",
           "label": "升级指数"
         }
       },
       "warnings": [
+        "event_frequency",
         "escalation_trend"
       ]
     },
@@ -453,16 +453,12 @@
       "metrics": {
         "event_frequency": {
           "today": 0,
-          "baseline": 0.3,
+          "baseline": 0.1,
           "baseline_days": 7,
           "delta_pct": -100,
           "flag": "normal",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -513,6 +509,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -526,10 +526,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -580,20 +576,22 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
           "today": 44,
-          "yesterday": 71,
-          "delta": -27,
-          "flag": "falling",
+          "yesterday": 44,
+          "delta": 0,
+          "flag": "normal",
           "label": "升级指数"
         }
       },
-      "warnings": [
-        "escalation_trend"
-      ]
+      "warnings": []
     },
     "myanmar": {
       "name": "缅甸内战",
@@ -608,10 +606,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -661,6 +655,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -674,10 +672,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -727,6 +721,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -754,10 +752,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -808,6 +802,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -819,10 +817,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -874,18 +868,24 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 78,
-          "yesterday": 73,
-          "delta": 5,
-          "flag": "normal",
+          "today": 15,
+          "yesterday": 78,
+          "delta": -63,
+          "flag": "falling",
           "label": "升级指数"
         }
       },
-      "warnings": []
+      "warnings": [
+        "escalation_trend"
+      ]
     },
     "congo-drc": {
       "name": "刚果(金)冲突",
@@ -900,10 +900,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -954,6 +950,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -965,10 +965,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -1019,6 +1015,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -1045,10 +1045,6 @@
           "flag": "normal",
           "label": "事件频率",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -1100,6 +1096,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -1111,10 +1111,6 @@
           "flag": "normal",
           "label": "关键事件",
           "histogram": [
-            {
-              "date": "2026-12-18",
-              "count": 0
-            },
             {
               "date": "2026-12-19",
               "count": 0
@@ -1165,6 +1161,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -1192,10 +1192,6 @@
           "label": "事件频率",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 1
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -1245,6 +1241,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -1258,10 +1258,6 @@
           "label": "关键事件",
           "histogram": [
             {
-              "date": "2026-12-18",
-              "count": 0
-            },
-            {
               "date": "2026-12-19",
               "count": 0
             },
@@ -1312,22 +1308,28 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
         "escalation_trend": {
-          "today": 15,
+          "today": 50,
           "yesterday": 15,
-          "delta": 0,
-          "flag": "normal",
+          "delta": 35,
+          "flag": "rising",
           "label": "升级指数"
         }
       },
-      "warnings": []
+      "warnings": [
+        "escalation_trend"
+      ]
     }
   },
-  "total_warnings": 5,
-  "flagged_conflicts": 4,
+  "total_warnings": 6,
+  "flagged_conflicts": 5,
   "thresholds": {
     "elevated_ratio": 2.0,
     "depressed_ratio": 0.5,

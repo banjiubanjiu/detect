@@ -5,8 +5,18 @@
     <link>https://detect.example.com</link>
     <description>实时追踪全球主要冲突态势，多源聚合情报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:47:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:19:41 +0000</lastBuildDate>
     <atom:link href="https://detect.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[美伊对峙] IRANIAN → NAVAL : Impose blockade, restrict movement (Tehran, Tehran, Iran)</title>
+      <link>http://www.iranherald.com/news/279536140/iran-more-ready-than-ever-for-war-with-us-fm</link>
+      <description>GDELT Event: Impose blockade, restrict movement. Actors: IRANIAN / NAVAL. Location: Tehran, Tehran, Iran. Goldstein Scale: -9.5. Mentioned in 1 sources.</description>
+      <guid isPermaLink="true">http://www.iranherald.com/news/279536140/iran-more-ready-than-ever-for-war-with-us-fm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>美伊对峙</category>
+      <category>军事动态</category>
+      <source url="http://www.iranherald.com/news/279536140/iran-more-ready-than-ever-for-war-with-us-fm">iranherald.com</source>
+    </item>
     <item>
       <title>[巴以冲突] TERRORIST ORGANIZATION → LEBANON : Use conventional military force, not specified below (Israel)</title>
       <link>https://www.israelnationalnews.com/news/440033</link>
@@ -496,16 +506,6 @@
       <category>美伊对峙</category>
       <category>军事动态</category>
       <source url="https://www.breitbart.com/middle-east/2026/12/23/anonymous-report-claims-nvidia-chips-found-in-iranian-drones/">breitbart.com</source>
-    </item>
-    <item>
-      <title>[苏丹内战] NIGERIAN → nan : Use conventional military force, not specified below (Sudan)</title>
-      <link>https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/</link>
-      <description>GDELT Event: Use conventional military force, not specified below. Actors: NIGERIAN / nan. Location: Sudan. Goldstein Scale: -10.0. Mentioned in 3 sources.</description>
-      <guid isPermaLink="true">https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>苏丹内战</category>
-      <category>军事动态</category>
-      <source url="https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/">foreignpolicy.com</source>
     </item>
   </channel>
 </rss>
